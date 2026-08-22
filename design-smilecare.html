@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmileCare — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-smilecare.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="designs.html" class="nav-logo">KG.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="designs.html" class="nav-back">← Back to Designs</a>
+</nav>
+
+<!-- ══ 01 — HERO ══ -->
+<section id="hero">
+  <div class="hero-inner reveal">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Case Study · UI/UX Design · Figma</div>
+      <h1 class="hero-title">
+        Smile<br>
+        <span class="accent-line">Care</span>
+      </h1>
+      <p class="hero-desc">
+        A dental clinic website redesign — turning a stressful, unfamiliar process into a
+        warm, trustworthy digital front door for patients booking their first appointment.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">UI/UX Design</span>
+        <span class="tag">Healthcare</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Responsive Web</span>
+        <span class="tag">Clinic Website</span>
+        <span class="tag">Booking Flow</span>
+      </div>
+    </div>
+
+    <div class="hero-preview">
+      <img src="images/homepage-hero-crop.webp" alt="SmileCare homepage hero preview">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — PROJECT OVERVIEW ══ -->
+<div class="section reveal">
+  <div class="section-label">02 — Project Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <div class="info-grid">
+    <div class="info-block">
+      <span class="info-label-sm">Role</span>
+      <span class="info-value">UI/UX Designer</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Platform</span>
+      <span class="info-value">Responsive Web</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Tools</span>
+      <span class="info-value">Figma</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Context</span>
+      <span class="info-value">Personal / Concept Project</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Duration</span>
+      <span class="info-value">3–4 weeks · 2024–2025</span>
+    </div>
+  </div>
+  <div style="margin-top:40px;">
+    <div class="info-label-sm" style="margin-bottom:16px;">My Responsibilities</div>
+    <div class="resp-grid">
+      <div class="resp-pill">User Research</div>
+      <div class="resp-pill">User Flow</div>
+      <div class="resp-pill">Wireframing</div>
+      <div class="resp-pill">UI Design</div>
+      <div class="resp-pill">Prototyping</div>
+      <div class="resp-pill">Design System</div>
+      <div class="resp-pill">Usability Testing</div>
+      <div class="resp-pill">High-Fidelity Design</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — THE PROBLEM ══ -->
+<div class="section reveal">
+  <div class="section-label">03 — The Problem</div>
+  <h2 class="section-title">What Was<br>Broken</h2>
+  <p class="section-body">
+    Most dental clinic websites read like a list of services with a phone number at the
+    bottom — clinical, impersonal, and unhelpful for someone who's actually anxious about
+    booking an appointment.
+    <strong>There was no clear way to see pricing, meet the actual dentists, or feel reassured before ever setting foot in the clinic.</strong>
+  </p>
+
+  <div style="margin-top:40px;background:var(--card-bg);border:1px solid rgba(29,166,166,.2);border-radius:16px;padding:32px;backdrop-filter:blur(8px);">
+    <div class="info-label-sm" style="margin-bottom:12px;">Problem Statement</div>
+    <p style="font-size:1.05rem;font-weight:600;color:var(--ink);line-height:1.6;font-style:italic;">
+      "How might we design a dental clinic website that puts patients at ease, shows exactly what to expect, and makes booking an appointment feel simple instead of stressful?"
+    </p>
+  </div>
+
+  <div class="card-grid-3" style="margin-top:32px;">
+    <div class="card">
+      <div class="card-num">01</div>
+      <div class="card-title">Clinical, Cold Presentation</div>
+      <div class="card-desc">Generic stock photography and dense service lists did nothing to ease the anxiety many patients feel about dental visits.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <div class="card-title">Hidden Pricing</div>
+      <div class="card-desc">Cost information was rarely available upfront, forcing patients to call just to get a rough estimate.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <div class="card-title">No Real Proof of Results</div>
+      <div class="card-desc">Patients had no way to see actual before-and-after results or read genuine reviews before committing to treatment.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <div class="card-title">Faceless Specialists</div>
+      <div class="card-desc">Dentist bios, if they existed at all, gave no sense of who would actually be treating the patient.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">05</div>
+      <div class="card-title">Confusing Booking Process</div>
+      <div class="card-desc">Appointment booking often required a phone call during business hours, with no online alternative for the actual scheduling step.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">06</div>
+      <div class="card-title">Unclear Service Scope</div>
+      <div class="card-desc">Patients couldn't easily tell which treatments the clinic offered, from routine cleanings to cosmetic and pediatric care.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — THE GOAL ══ -->
+<div class="section reveal">
+  <div class="section-label">04 — The Goal</div>
+  <h2 class="section-title">What We<br>Set Out to Build</h2>
+  <p class="section-body">Six design goals shaping a clinic website that reassures before it sells.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🦷</div>
+      <div class="goal-text">
+        <h4>Warm, Reassuring Hero</h4>
+        <p>A homepage that leads with real, comfortable photography and clear trust signals — reviews, certifications, patient counts — before any sales pitch.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">💰</div>
+      <div class="goal-text">
+        <h4>Transparent Pricing</h4>
+        <p>A dedicated Pricing & Plans page so patients can gauge cost expectations before ever calling the clinic.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📸</div>
+      <div class="goal-text">
+        <h4>Real Patient Proof</h4>
+        <p>A patient gallery with an interactive before-and-after slider, replacing vague promises with visible results.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">👩‍⚕️</div>
+      <div class="goal-text">
+        <h4>Meet the Specialists</h4>
+        <p>Named dentist profiles with photos and specialties, so patients know exactly who they'll be seeing.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📅</div>
+      <div class="goal-text">
+        <h4>Frictionless Booking</h4>
+        <p>A prominent "Book Appointment" path available from every page, paired with a simple contact form as a fallback.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🎨</div>
+      <div class="goal-text">
+        <h4>Calming Visual Identity</h4>
+        <p>A teal-and-coral palette that feels clean and clinical without losing warmth — closer to a wellness brand than a hospital form.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TARGET USERS ══ -->
+<div class="section reveal">
+  <div class="section-label">05 — Target Users</div>
+  <h2 class="section-title">Who We<br>Designed For</h2>
+  <p class="section-body">Three patient types — each needing a different kind of reassurance before booking.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="persona-card">
+      <div class="persona-role-badge">Anxious First-Timer</div>
+      <div class="persona-name">Michelle Dizon</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Office worker, late 20s. Hasn't seen a dentist in years and feels anxious about what to expect.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Doesn't know what a first visit involves</li>
+        <li>Worried about unexpected costs</li>
+        <li>Wants to see the clinic feels clean and modern</li>
+        <li>Prefers booking online over calling</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Parent Booking for Kids</div>
+      <div class="persona-name">Jason Reyes</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Parent, mid-30s. Looking for a clinic that's genuinely comfortable treating young children.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Needs confirmation the clinic offers pediatric care</li>
+        <li>Wants a dentist his kids won't be afraid of</li>
+        <li>Needs clear appointment times around school hours</li>
+        <li>Wants to see reviews from other parents</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Cosmetic Patient</div>
+      <div class="persona-name">Elena Rodriguez</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Marketing professional, early 30s. Considering veneers or whitening and wants to see real results first.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Wants before-and-after proof, not stock photos</li>
+        <li>Needs to compare pricing across treatment options</li>
+        <li>Wants to know which specialist handles cosmetic work</li>
+        <li>Cautious about committing without seeing real cases</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESEARCH ══ -->
+<div class="section reveal">
+  <div class="section-label">06 — User Research</div>
+  <h2 class="section-title">How We<br>Found the Gaps</h2>
+  <p class="section-body">Research focused on what actually reassures a hesitant patient before they'll commit to booking.</p>
+  <div class="card-grid-2" style="margin-top:56px;">
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Patient Journey Mapping</div>
+      <div class="card-desc" style="margin-top:12px;">Mapped the path from "needs a dentist" to "booked an appointment" to find where hesitation and drop-off happened.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Competitor Analysis</div>
+      <div class="card-desc" style="margin-top:12px;">Reviewed clinic and wellness brand websites to see which trust signals actually reduced patient anxiety.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">User Persona Research</div>
+      <div class="card-desc" style="margin-top:12px;">Defined three patient types — Anxious First-Timer, Parent Booking for Kids, and Cosmetic Patient — each needing different proof points.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Key Insight</div>
+      <div class="card-desc" style="margin-top:12px;"><strong style="color:var(--ink);">Visible proof beat persuasive copy every time.</strong> Real before-and-after photos and named specialists reassured patients far more than any amount of reassuring text.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 07 — USER PERSONA ══ -->
+<div class="section reveal">
+  <div class="section-label">07 — User Persona</div>
+  <h2 class="section-title">Primary<br>Personas</h2>
+  <p class="section-body">Three patient archetypes — each shaping a different part of the site's trust-building.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:56px;">
+    <div style="background:var(--card-bg);border:1px solid rgba(29,166,166,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Anxious First-Timer</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Michelle Dizon</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 27 · Office Administrator · Moderate tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Understand what a first visit involves</li>
+        <li>See rough pricing before booking</li>
+        <li>Book an appointment without calling</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Most clinic sites feel cold and clinical</li>
+        <li>No visible pricing anywhere on the site</li>
+        <li>Booking only available by phone during work hours</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(29,166,166,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Parent Booking for Kids</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Jason Reyes</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 34 · Operations Manager · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Confirm the clinic handles pediatric dentistry well</li>
+        <li>Find a dentist his kids will feel comfortable with</li>
+        <li>Book around school and work schedules</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Pediatric services buried among general listings</li>
+        <li>No specialist photos or bios to reference</li>
+        <li>Unclear clinic hours on weekends</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(29,166,166,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Cosmetic Patient</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Elena Rodriguez</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 31 · Marketing Manager · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>See real before-and-after cosmetic results</li>
+        <li>Compare pricing across veneers, whitening, and more</li>
+        <li>Know which specialist handles cosmetic cases</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>No visual proof of past cosmetic work</li>
+        <li>Pricing requires a phone call to obtain</li>
+        <li>Can't tell which dentist to request</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 08 — USER FLOW ══ -->
+<div class="section reveal">
+  <div class="section-label">08 — User Flow</div>
+  <h2 class="section-title">The Booking<br>Journey</h2>
+  <p class="section-body">The core flow a first-time visitor follows from landing on the homepage to booking an appointment.</p>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-dot">01</div>
+      <div class="flow-content">
+        <h4>Land on the Homepage</h4>
+        <p>Sees the reassuring hero, trust badges, and a clear "Book Your Appointment" call-to-action immediately.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">02</div>
+      <div class="flow-content">
+        <h4>Browse Services</h4>
+        <p>Checks the Services page to confirm the clinic offers the specific treatment they need.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">03</div>
+      <div class="flow-content">
+        <h4>Check Pricing</h4>
+        <p>Visits Pricing & Plans to get a realistic cost expectation before committing further.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">04</div>
+      <div class="flow-content">
+        <h4>Browse the Patient Gallery</h4>
+        <p>Drags through the before-and-after tooth slider to see real results for treatments they're considering.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">05</div>
+      <div class="flow-content">
+        <h4>Read About the Clinic</h4>
+        <p>Visits About Us to see the specialists' faces and read the clinic's mission and safety standards.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">06</div>
+      <div class="flow-content">
+        <h4>Book or Send a Message</h4>
+        <p>Books an appointment directly, or sends a message through Contact Us if they have questions first.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 09 — INFORMATION ARCHITECTURE ══ -->
+<div class="section reveal">
+  <div class="section-label">09 — Information Architecture</div>
+  <h2 class="section-title">Structuring<br>the Site</h2>
+  <p class="section-body">Core sections of the site, organized around what a hesitant patient needs to see before booking.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="ia-card">
+      <div class="ia-label">Home</div>
+      <ul class="ia-list">
+        <li>Hero & trust badges</li>
+        <li>How it works (4 steps)</li>
+        <li>Services overview</li>
+        <li>Testimonials</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">About Us</div>
+      <ul class="ia-list">
+        <li>Mission & values</li>
+        <li>Technology & facilities</li>
+        <li>Meet the specialists</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Services</div>
+      <ul class="ia-list">
+        <li>General & preventive care</li>
+        <li>Cosmetic dentistry</li>
+        <li>Orthodontics & implants</li>
+        <li>Pediatric dentistry</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Pricing & Plans</div>
+      <ul class="ia-list">
+        <li>Treatment pricing</li>
+        <li>Payment / plan options</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Patient Gallery</div>
+      <ul class="ia-list">
+        <li>Before & after slider</li>
+        <li>Real patient results</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Contact Us</div>
+      <ul class="ia-list">
+        <li>Book appointment form</li>
+        <li>Clinic hours & location</li>
+        <li>Direct contact details</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 10 — WIREFRAMES ══ -->
+<div class="section reveal">
+  <div class="section-label">10 — Wireframes</div>
+  <h2 class="section-title">Early<br>Structure</h2>
+  <p class="section-body">Low-fidelity wireframes helped validate how much trust-building content the homepage could hold before it felt like a wall of marketing.</p>
+  <div class="wf-panel">
+    <div class="wf-label">Homepage — Wireframe Priorities</div>
+    <div class="wf-title">From Service List to Trust-First Layout</div>
+    <p class="wf-desc">Early drafts opened straight into a dense services grid. Wireframing reordered the homepage to lead with the reassuring hero, a simple 4-step "How It Works" section, and real patient results — pushing the full services list further down, once trust had already been established.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 11 — DESIGN DIRECTION ══ -->
+<div class="section reveal">
+  <div class="section-label">11 — Design Direction</div>
+  <h2 class="section-title">Visual<br>Direction</h2>
+  <p class="section-body">A calming, wellness-brand visual language that feels clean and clinical without losing warmth.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🩵</div>
+      <div class="goal-text">
+        <h4>Teal + Coral Palette</h4>
+        <p>A soft teal primary paired with a warm coral accent for calls-to-action — clinical cleanliness with a human touch.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📷</div>
+      <div class="goal-text">
+        <h4>Real Clinic Photography</h4>
+        <p>Actual treatment rooms, real specialists, and genuine patient moments replace generic stock dental imagery throughout.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🔄</div>
+      <div class="goal-text">
+        <h4>Interactive Before/After</h4>
+        <p>A draggable tooth slider lets patients directly compare results themselves, rather than reading a claim about them.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">✅</div>
+      <div class="goal-text">
+        <h4>Trust Badges Upfront</h4>
+        <p>Google rating, association certification, and sterilization standards appear directly on the homepage, not buried in a footer.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🧑‍⚕️</div>
+      <div class="goal-text">
+        <h4>Named, Photographed Specialists</h4>
+        <p>Every dentist has a real photo, name, and specialty — replacing the anonymity that made patients hesitant to book.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Responsive, Calm Layout</h4>
+        <p>Generous whitespace and soft rounded cards carry across breakpoints, keeping the site feeling calm on any device.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 12 — DESIGN SYSTEM ══ -->
+<div class="section reveal">
+  <div class="section-label">12 — Design System</div>
+  <h2 class="section-title">Design<br>System</h2>
+  <p class="section-body">The visual foundation keeping the homepage, services, and booking pages consistent across the site.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;">
+
+    <div class="ds-card">
+      <div class="ds-label">Typography · Inter</div>
+      <div class="type-showcase">
+        <div class="type-row"><span class="type-size-label">H1 · 48px Bold</span><span style="font-size:1.6rem;font-weight:900;letter-spacing:-.03em;color:var(--ink);">SMILECARE</span></div>
+        <div class="type-row"><span class="type-size-label">H2 · 32px Bold</span><span style="font-size:1.25rem;font-weight:800;color:var(--ink);">Bring Back the Confidence</span></div>
+        <div class="type-row"><span class="type-size-label">H3 · 24px SemiBold</span><span style="font-size:1rem;font-weight:700;color:var(--ink);">Meet Our Specialists</span></div>
+        <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;font-weight:400;color:var(--ink-light);">Experience modern, pain-free dental treatments tailored for the whole family.</span></div>
+        <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.75rem;font-weight:400;color:var(--ink-light);">4.9/5 from 1,200+ verified reviewers</span></div>
+        <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;color:var(--ink);">Book Your Appointment</span></div>
+      </div>
+    </div>
+
+    <div class="ds-card">
+      <div class="ds-label">Color System</div>
+      <div class="color-swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#0D4A4A;"></div><div class="swatch-name">Deep Teal</div><div class="swatch-hex">#0D4A4A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#1DA6A6;"></div><div class="swatch-name">Teal</div><div class="swatch-hex">#1DA6A6</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#5BC5C2;"></div><div class="swatch-name">Light Teal</div><div class="swatch-hex">#5BC5C2</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F0716A;"></div><div class="swatch-name">Coral</div><div class="swatch-hex">#F0716A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F5F0E8;border:1px solid #e0e0e0;"></div><div class="swatch-name">Sand</div><div class="swatch-hex">#F5F0E8</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#3F9D7A;"></div><div class="swatch-name">Success</div><div class="swatch-hex">#3F9D7A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C6432A;"></div><div class="swatch-name">Alert</div><div class="swatch-hex">#C6432A</div></div>
+      </div>
+    </div>
+
+    <div class="ds-card" style="grid-column:span 2;">
+      <div class="ds-label">UI Components</div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:20px;">
+        <div style="padding:12px 28px;background:var(--gold);color:#fff;border-radius:50px;font-size:.85rem;font-weight:700;">Book Your Appointment</div>
+        <div style="padding:12px 28px;background:transparent;border:2px solid var(--blue);color:var(--blue);border-radius:50px;font-size:.85rem;font-weight:700;">Explore Our Services</div>
+        <div style="padding:12px 28px;background:var(--navy);color:#fff;border-radius:50px;font-size:.85rem;font-weight:700;">Send Message</div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="badge-chip">🛡️ PDA Certified</div>
+        <div class="badge-chip">✓ 100% Sterilized</div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid #d5e4e2;border-radius:8px;font-size:.85rem;color:var(--ink-light);">Full Name</div>
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid var(--blue);border-radius:8px;font-size:.85rem;color:var(--ink);">Phone Number (focused)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 13 — KEY SCREENS / FINAL DESIGNS ══ -->
+<div class="section reveal">
+  <div class="section-label">13 — High-Fidelity Designs</div>
+  <h2 class="section-title">The Final<br>Designs</h2>
+  <p class="section-body">Key pages across the SmileCare site — each solving a specific gap identified during research.</p>
+
+  <div class="screens-showcase">
+
+    <!-- Homepage -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Home · Desktop Web</div>
+        <h3 class="screen-block-title">Homepage</h3>
+        <p class="screen-block-desc">Leads with a warm, reassuring hero and trust badges before ever asking for a commitment — followed by a simple 4-step "How It Works," real patient results, and genuine testimonials.</p>
+        <ul class="screen-feature-list">
+          <li>Trust badges (Google rating, PDA certification) placed above the fold</li>
+          <li>Real before-and-after carousel under "Real Patients. Real Results."</li>
+          <li>Booking CTA repeated at both the top and bottom of the page</li>
+        </ul>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/homepage.webp" alt="SmileCare homepage" loading="lazy">
+      </div>
+    </div>
+
+    <!-- About Us -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">About Us · Screen 02</div>
+        <h3 class="screen-block-title">About Us</h3>
+        <p class="screen-block-desc">Mission, values, and technology are shown before the specialists themselves — building institutional trust first, then personal trust through named, photographed dentists.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/about-us.webp" alt="SmileCare about us page" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Services · Screen 03</div>
+        <h3 class="screen-block-title">Services</h3>
+        <p class="screen-block-desc">A clear, categorized breakdown of every treatment offered — from general and preventive care to cosmetic, orthodontic, and pediatric dentistry — so patients can confirm fit at a glance.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/services.webp" alt="SmileCare services page" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Pricing -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Pricing & Plans · Screen 04</div>
+        <h3 class="screen-block-title">Pricing & Plans</h3>
+        <p class="screen-block-desc">Upfront treatment pricing, directly addressing the single biggest source of hesitation found during research — no more calling just to ask "how much?"</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/pricing-plans.webp" alt="SmileCare pricing and plans page" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Patient Gallery -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Patient Gallery · Screen 05</div>
+        <h3 class="screen-block-title">Patient Gallery — Draggable Before/After</h3>
+        <p class="screen-block-desc">An interactive draggable tooth slider lets patients compare real before-and-after results themselves, turning a passive claim into active, self-directed proof.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/patient-gallery.webp" alt="SmileCare patient gallery with draggable slider" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Contact Us · Screen 06</div>
+        <h3 class="screen-block-title">Contact Us</h3>
+        <p class="screen-block-desc">A simple booking form paired with clinic hours and direct contact details — giving hesitant patients a low-pressure way to reach out before formally booking.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/contact-us.webp" alt="SmileCare contact us page" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 14 — USABILITY TESTING ══ -->
+<div class="section reveal">
+  <div class="section-label">14 — Usability Testing</div>
+  <h2 class="section-title">Testing With<br>Real Patients</h2>
+  <p class="section-body">Walkthroughs with hesitant first-time patients surfaced trust gaps before the designs were finalized.</p>
+  <div class="usability-grid">
+    <div class="usability-card">
+      <h4>Issues Found</h4>
+      <ul>
+        <li>Pricing page felt disconnected from the services it referenced</li>
+        <li>Before/after slider wasn't obviously draggable at first glance</li>
+        <li>Specialist bios lacked enough detail to build confidence</li>
+        <li>Booking CTA was missing from the About Us page</li>
+        <li>Trust badges felt too small to register on first scan</li>
+      </ul>
+    </div>
+    <div class="usability-card" style="grid-column:span 2;">
+      <h4>Improvements Made</h4>
+      <ul style="display:grid;grid-template-columns:1fr 1fr;gap:7px 32px;">
+        <li>Cross-linked each pricing tier back to its matching service</li>
+        <li>Added a visible drag-handle cue on the before/after slider</li>
+        <li>Expanded specialist cards with years of experience and focus area</li>
+        <li>Added a persistent "Book Appointment" button across all pages</li>
+        <li>Enlarged trust badges and moved them higher on the homepage</li>
+        <li>Added clinic hours directly beside the contact form</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 15 — BEFORE & AFTER ══ -->
+<div class="section reveal">
+  <div class="section-label">15 — Before & After</div>
+  <h2 class="section-title">Before &<br>After</h2>
+  <div class="decisions-list">
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">The homepage opened directly into a dense services grid, with no reassurance or trust signals before the sales pitch.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Reordered the homepage to lead with a warm hero, trust badges, and a simple "How It Works" section before any service listing.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Pricing was unavailable anywhere on the site, requiring a phone call just to get a rough estimate.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added a dedicated Pricing & Plans page with treatment costs visible upfront, cross-linked to each service.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Dentist profiles, when they existed, gave no real sense of who would be treating the patient.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added named specialist cards with real photos, years of experience, and area of focus on the About Us page.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Patient results were described in text only, with no way to actually see the outcome of a treatment.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Built an interactive draggable before/after slider in the Patient Gallery, letting visitors compare results themselves.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 16 — KEY TAKEAWAYS ══ -->
+<div class="section reveal">
+  <div class="section-label">16 — Key Takeaways</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+  <div class="takeaways-list">
+    <div class="takeaway">
+      <div class="takeaway-num">01</div>
+      <div class="takeaway-content">
+        <h4>Reassurance has to come before the pitch.</h4>
+        <p>Reordering the homepage to lead with trust signals rather than services changed how patients perceived the entire site, before they'd read a single word of copy.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">02</div>
+      <div class="takeaway-content">
+        <h4>Hidden pricing is a bigger barrier than high pricing.</h4>
+        <p>Patients weren't necessarily price-sensitive — they were uncertainty-sensitive. Simply showing a number reduced hesitation more than any discount would have.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">03</div>
+      <div class="takeaway-content">
+        <h4>Interactive proof beats static claims.</h4>
+        <p>Letting patients drag the before/after slider themselves built more confidence than a paragraph describing "amazing results" ever could.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">04</div>
+      <div class="takeaway-content">
+        <h4>Healthcare UX is trust design first, visual design second.</h4>
+        <p>Every strong design decision on this project traced back to a specific trust gap found in research — the visual language just made that trust legible.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Next Project</div>
+    <h2 class="cta-title">See More Work</h2>
+    <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+    <a href="designs.html" class="btn-primary">Back to Designs →</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2024 Kent John C. Domalaon · UI/UX Designer & Frontend Developer</p>
+</footer>
+
+<script src="design-smilecare.js"></script>
+</body>
+</html>

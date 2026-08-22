@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Philippines — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-explore.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="designs.html" class="nav-logo">KG.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="designs.html" class="nav-back">← Back to Designs</a>
+</nav>
+
+<!-- ══ 01 — HERO ══ -->
+<section id="hero">
+  <div class="hero-inner reveal">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Case Study · UI/UX Design · Figma</div>
+      <h1 class="hero-title">
+        Explore<br>
+        <span class="accent-line">Philippines</span>
+      </h1>
+      <p class="hero-desc">
+        A travel discovery platform — branded "Lakbay" — that helps Filipino and international
+        travelers find, save, and plan trips to the country's 7,641 islands, backed by real
+        traveler reviews instead of scattered blogs and outdated tourism sites.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">UI/UX Design</span>
+        <span class="tag">Travel & Tourism</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Mobile App</span>
+        <span class="tag">Responsive Web</span>
+        <span class="tag">Community Reviews</span>
+      </div>
+    </div>
+
+    <div class="hero-preview">
+      <img src="images/poster-hero-crop.webp" alt="Explore Philippines landing hero preview">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — PROJECT OVERVIEW ══ -->
+<div class="section reveal">
+  <div class="section-label">02 — Project Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <div class="info-grid">
+    <div class="info-block">
+      <span class="info-label-sm">Role</span>
+      <span class="info-value">UI/UX Designer</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Platform</span>
+      <span class="info-value">Mobile App + Responsive Web</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Tools</span>
+      <span class="info-value">Figma</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Context</span>
+      <span class="info-value">Personal / Concept Project</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Duration</span>
+      <span class="info-value">4–6 weeks · 2024–2025</span>
+    </div>
+  </div>
+  <div style="margin-top:40px;">
+    <div class="info-label-sm" style="margin-bottom:16px;">My Responsibilities</div>
+    <div class="resp-grid">
+      <div class="resp-pill">User Research</div>
+      <div class="resp-pill">User Flow</div>
+      <div class="resp-pill">Wireframing</div>
+      <div class="resp-pill">UI Design</div>
+      <div class="resp-pill">Prototyping</div>
+      <div class="resp-pill">Design System</div>
+      <div class="resp-pill">Usability Testing</div>
+      <div class="resp-pill">High-Fidelity Design</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — THE PROBLEM ══ -->
+<div class="section reveal">
+  <div class="section-label">03 — The Problem</div>
+  <h2 class="section-title">What Was<br>Broken</h2>
+  <p class="section-body">
+    Planning a trip around the Philippines means piecing information together from scattered
+    travel blogs, outdated government tourism pages, and conflicting social media posts.
+    <strong>There's no single place travelers can trust for accurate destination info, honest reviews, and a way to plan and save their trip in one flow.</strong>
+  </p>
+
+  <div style="margin-top:40px;background:var(--card-bg);border:1px solid rgba(14,124,134,.2);border-radius:16px;padding:32px;backdrop-filter:blur(8px);">
+    <div class="info-label-sm" style="margin-bottom:12px;">Problem Statement</div>
+    <p style="font-size:1.05rem;font-weight:600;color:var(--ink);line-height:1.6;font-style:italic;">
+      "How might we design a travel platform that lets people discover Philippine destinations,
+      trust the reviews they read, and plan a trip — all without jumping between five different apps and websites?"
+    </p>
+  </div>
+
+  <div class="card-grid-3" style="margin-top:32px;">
+    <div class="card">
+      <div class="card-num">01</div>
+      <div class="card-title">Scattered Information</div>
+      <div class="card-desc">Destination details, prices, and travel tips live across dozens of blogs and pages, with no consistent format or reliability.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <div class="card-title">Untrustworthy Reviews</div>
+      <div class="card-desc">Generic star ratings on map apps don't reflect real traveler experiences — no context, no photos, no local nuance.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <div class="card-title">No Trip Planning Tools</div>
+      <div class="card-desc">Travelers had to manually screenshot or bookmark destinations across apps, with no way to organize them into an actual itinerary.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <div class="card-title">Missing Practical Info</div>
+      <div class="card-desc">Currency, local transport, and best time to visit were rarely available together with the destination itself.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">05</div>
+      <div class="card-title">Weak Community Layer</div>
+      <div class="card-desc">No incentive for experienced travelers to share detailed reviews — no recognition, no reputation, no reason to contribute.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">06</div>
+      <div class="card-title">Foreigner-Unfriendly</div>
+      <div class="card-desc">International tourists especially struggled to find practical, dependable information written with them in mind.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — THE GOAL ══ -->
+<div class="section reveal">
+  <div class="section-label">04 — The Goal</div>
+  <h2 class="section-title">What We<br>Set Out to Build</h2>
+  <p class="section-body">Six design goals shaping a single, trustworthy home for discovering and planning Philippine travel.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🗺️</div>
+      <div class="goal-text">
+        <h4>Curated Destination Discovery</h4>
+        <p>Real photography and structured destination pages — weather, cost, transport, and best time to visit, all in one place.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">⭐</div>
+      <div class="goal-text">
+        <h4>Verified Traveler Reviews</h4>
+        <p>Photo-backed reviews from real travelers, filterable by recency and relevance, replacing generic map-app ratings.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">❤️</div>
+      <div class="goal-text">
+        <h4>Save & Plan in One Flow</h4>
+        <p>Let travelers save destinations to a favorites list and build a lightweight itinerary without leaving the app.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🏅</div>
+      <div class="goal-text">
+        <h4>Gamified Community Profile</h4>
+        <p>Travel badges, islands-visited counts, and review history give frequent travelers a reason to keep contributing.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🌴</div>
+      <div class="goal-text">
+        <h4>Warm, Tropical Identity</h4>
+        <p>A visual language built on real photography and warm tropical color — inviting rather than generic or corporate.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Mobile-First, Web-Ready</h4>
+        <p>Designed mobile-first for on-the-go travelers, with a responsive layout that scales cleanly to desktop for trip planning at home.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TARGET USERS ══ -->
+<div class="section reveal">
+  <div class="section-label">05 — Target Users</div>
+  <h2 class="section-title">Who We<br>Designed For</h2>
+  <p class="section-body">Three traveler types — each with different trust needs and planning habits.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="persona-card">
+      <div class="persona-role-badge">Domestic Explorer</div>
+      <div class="persona-name">Anna Lim</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Filipino professional, late 20s. Takes frequent weekend trips and wants fresh, lesser-known local spots without overspending.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Tired of the same overexposed tourist spots</li>
+        <li>Wants honest pricing before committing</li>
+        <li>No easy way to save trip ideas for later</li>
+        <li>Wants to see what locals actually recommend</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Foreign Backpacker</div>
+      <div class="persona-name">Julian Banks</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Australian traveler, mid-20s. First time in the Philippines. Needs practical, dependable info written for a foreigner.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Unsure about currency, safety, and local transport</li>
+        <li>Can't tell which reviews are trustworthy</li>
+        <li>Language and cultural context often missing</li>
+        <li>Wants a clear "best time to visit" per island</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Community Contributor</div>
+      <div class="persona-name">Maya Santos</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Frequent traveler and content creator, early 30s. Loves documenting trips and wants recognition for detailed reviews.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>No reputation system for experienced reviewers</li>
+        <li>Reviews get buried with no way to stand out</li>
+        <li>Wants to build a visible travel profile over time</li>
+        <li>No easy way to attach photos to a review</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESEARCH ══ -->
+<div class="section reveal">
+  <div class="section-label">06 — User Research</div>
+  <h2 class="section-title">How We<br>Found the Gaps</h2>
+  <p class="section-body">Research centered on how travelers currently plan Philippine trips — and why so much of that process feels untrustworthy.</p>
+  <div class="card-grid-2" style="margin-top:56px;">
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Travel Journey Mapping</div>
+      <div class="card-desc" style="margin-top:12px;">Mapped the full trip-planning journey — from first destination search to post-trip review — to find where travelers lost confidence.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Competitor Analysis</div>
+      <div class="card-desc" style="margin-top:12px;">Reviewed travel apps and map-review platforms to see what made reviews feel credible versus generic and skippable.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">User Persona Research</div>
+      <div class="card-desc" style="margin-top:12px;">Defined three traveler types — Domestic Explorer, Foreign Backpacker, and Community Contributor — each pulling the design in a different direction.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Key Insight</div>
+      <div class="card-desc" style="margin-top:12px;"><strong style="color:var(--ink);">Trust, not volume of content, drove decisions.</strong> Travelers wanted fewer, more credible reviews with real photos over hundreds of generic star ratings.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 07 — USER PERSONA ══ -->
+<div class="section reveal">
+  <div class="section-label">07 — User Persona</div>
+  <h2 class="section-title">Primary<br>Personas</h2>
+  <p class="section-body">Three traveler archetypes — each defining a key part of the discovery-to-review loop.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:56px;">
+    <div style="background:var(--card-bg);border:1px solid rgba(14,124,134,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Domestic Explorer</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Anna Lim</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 28 · Marketing Associate · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Discover under-the-radar local destinations</li>
+        <li>Save trip ideas for future long weekends</li>
+        <li>Compare real prices before booking</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Same overexposed spots on every platform</li>
+        <li>No saved-list feature that syncs across devices</li>
+        <li>Pricing info is inconsistent or outdated</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(14,124,134,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Foreign Backpacker</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Julian Banks</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 26 · Software Engineer · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Understand currency, transport, and safety upfront</li>
+        <li>Read reviews he can actually trust</li>
+        <li>Plan a multi-island route efficiently</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Practical info scattered across many sources</li>
+        <li>Can't verify if a review is recent or relevant</li>
+        <li>No clear guidance on inter-island transport</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(14,124,134,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Community Contributor</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Maya Santos</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 31 · Content Creator · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Build a visible, credible travel profile</li>
+        <li>Share detailed, photo-rich reviews</li>
+        <li>Earn recognition for frequent contributions</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>No reputation or badge system anywhere</li>
+        <li>Reviews disappear into generic feeds</li>
+        <li>Photo attachments are clunky on most platforms</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 08 — USER FLOW ══ -->
+<div class="section reveal">
+  <div class="section-label">08 — User Flow</div>
+  <h2 class="section-title">The Discovery<br>Journey</h2>
+  <p class="section-body">The core flow a traveler follows from first search to leaving a review after the trip.</p>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-dot">01</div>
+      <div class="flow-content">
+        <h4>Search or Browse</h4>
+        <p>User searches "Where to next?" or browses curated categories like Tourist Spots and Provinces on the home screen.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">02</div>
+      <div class="flow-content">
+        <h4>View Destination Details</h4>
+        <p>Opens a destination page with weather, cost, best time to visit, traveler tips, and must-see spots.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">03</div>
+      <div class="flow-content">
+        <h4>Save to Favorites</h4>
+        <p>Bookmarks the destination to a personal Saved list for later comparison and planning.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">04</div>
+      <div class="flow-content">
+        <h4>Check Suggested Itinerary</h4>
+        <p>Reviews a day-by-day suggested itinerary and nearby accommodations before committing to dates.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">05</div>
+      <div class="flow-content">
+        <h4>Plan the Trip</h4>
+        <p>Taps "Plan Your Trip" to lock in the destination and move it from saved to active planning.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">06</div>
+      <div class="flow-content">
+        <h4>Share a Review</h4>
+        <p>After the trip, the user writes a photo-backed review, earning progress toward travel badges.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 09 — INFORMATION ARCHITECTURE ══ -->
+<div class="section reveal">
+  <div class="section-label">09 — Information Architecture</div>
+  <h2 class="section-title">Structuring<br>the App</h2>
+  <p class="section-body">Core sections of the platform, organized around the discover → save → share loop.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="ia-card">
+      <div class="ia-label">Home / Discover</div>
+      <ul class="ia-list">
+        <li>Search & categories</li>
+        <li>Weather widget</li>
+        <li>Featured articles</li>
+        <li>Popular destinations</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Destinations</div>
+      <ul class="ia-list">
+        <li>Destination overview</li>
+        <li>Traveler tips & transport</li>
+        <li>Must-see spots & gallery</li>
+        <li>Suggested itinerary</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Saved</div>
+      <ul class="ia-list">
+        <li>Favorites list</li>
+        <li>Sort & filter</li>
+        <li>Recommended for you</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Community / Reviews</div>
+      <ul class="ia-list">
+        <li>Traveler gallery</li>
+        <li>Review highlights</li>
+        <li>Write a review</li>
+        <li>Filter by recency / photos</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Profile</div>
+      <ul class="ia-list">
+        <li>Travel stats & badges</li>
+        <li>Recent reviews</li>
+        <li>Travel buddies</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Settings</div>
+      <ul class="ia-list">
+        <li>Account settings</li>
+        <li>Payment methods</li>
+        <li>Notifications & privacy</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 10 — WIREFRAMES ══ -->
+<div class="section reveal">
+  <div class="section-label">10 — Wireframes</div>
+  <h2 class="section-title">Early<br>Structure</h2>
+  <p class="section-body">Low-fidelity wireframes helped validate how much practical information a destination page could hold before it felt overwhelming.</p>
+  <div class="wf-panel">
+    <div class="wf-label">Destination Page — Wireframe Priorities</div>
+    <div class="wf-title">From One Long Page to Scannable Sections</div>
+    <p class="wf-desc">Early drafts crammed weather, tips, accommodations, and reviews into a single unbroken scroll. Wireframing split the page into clearly labeled sections — Overview, Traveler Tips, Must-See Spots, Itinerary — each scannable on its own instead of demanding a full read-through.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 11 — DESIGN DIRECTION ══ -->
+<div class="section reveal">
+  <div class="section-label">11 — Design Direction</div>
+  <h2 class="section-title">Visual<br>Direction</h2>
+  <p class="section-body">A warm, photography-led visual language that feels like a trusted local friend rather than a generic travel aggregator.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🌊</div>
+      <div class="goal-text">
+        <h4>Tropical Teal + Coral</h4>
+        <p>Ocean teal as the primary color paired with warm coral accents — evoking the sea and sunset light without leaning corporate-blue.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📷</div>
+      <div class="goal-text">
+        <h4>Real Photography First</h4>
+        <p>Every card and hero uses real destination photography rather than illustrations, letting the islands themselves sell the experience.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🏆</div>
+      <div class="goal-text">
+        <h4>Visible Achievement</h4>
+        <p>Travel badges and level indicators are surfaced prominently on the profile to reward frequent, high-quality contributors.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">💬</div>
+      <div class="goal-text">
+        <h4>Review-Led Cards</h4>
+        <p>Star ratings sit next to context — photos, helpful counts, and tags — so credibility is visible before reading a single word.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🧭</div>
+      <div class="goal-text">
+        <h4>Practical Info, Upfront</h4>
+        <p>Weather, cost, and transport appear directly on the destination header — no digging required before deciding to save it.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Mobile-First, Responsive</h4>
+        <p>Core flows are designed mobile-first, with the saved-destinations view scaling into a sidebar layout on larger screens.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 12 — DESIGN SYSTEM ══ -->
+<div class="section reveal">
+  <div class="section-label">12 — Design System</div>
+  <h2 class="section-title">Design<br>System</h2>
+  <p class="section-body">The visual foundation keeping discovery, saved lists, and reviews consistent across the platform.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;">
+
+    <div class="ds-card">
+      <div class="ds-label">Typography · Inter</div>
+      <div class="type-showcase">
+        <div class="type-row"><span class="type-size-label">H1 · 48px Bold</span><span style="font-size:1.6rem;font-weight:900;letter-spacing:-.03em;color:var(--ink);">EXPLORE PHILIPPINES</span></div>
+        <div class="type-row"><span class="type-size-label">H2 · 32px Bold</span><span style="font-size:1.25rem;font-weight:800;color:var(--ink);">Palawan, The Last Frontier</span></div>
+        <div class="type-row"><span class="type-size-label">H3 · 24px SemiBold</span><span style="font-size:1rem;font-weight:700;color:var(--ink);">Must-See Spots</span></div>
+        <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;font-weight:400;color:var(--ink-light);">Often voted the best island in the world, Palawan is a sprawling archipelago.</span></div>
+        <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.75rem;font-weight:400;color:var(--ink-light);">3 days ago · Coron</span></div>
+        <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;color:var(--ink);">Plan Your Trip →</span></div>
+      </div>
+    </div>
+
+    <div class="ds-card">
+      <div class="ds-label">Color System</div>
+      <div class="color-swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#0B3B36;"></div><div class="swatch-name">Deep Teal</div><div class="swatch-hex">#0B3B36</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#0E7C86;"></div><div class="swatch-name">Ocean Teal</div><div class="swatch-hex">#0E7C86</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#2FA3A8;"></div><div class="swatch-name">Light Teal</div><div class="swatch-hex">#2FA3A8</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#E2703A;"></div><div class="swatch-name">Coral</div><div class="swatch-hex">#E2703A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F5F0E8;border:1px solid #e0e0e0;"></div><div class="swatch-name">Sand</div><div class="swatch-hex">#F5F0E8</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#3F9D7A;"></div><div class="swatch-name">Success</div><div class="swatch-hex">#3F9D7A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C6432A;"></div><div class="swatch-name">Alert</div><div class="swatch-hex">#C6432A</div></div>
+      </div>
+    </div>
+
+    <div class="ds-card" style="grid-column:span 2;">
+      <div class="ds-label">UI Components</div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:20px;">
+        <div style="padding:12px 28px;background:var(--gold);color:#fff;border-radius:8px;font-size:.85rem;font-weight:700;">Plan Your Trip</div>
+        <div style="padding:12px 28px;background:transparent;border:2px solid var(--blue);color:var(--blue);border-radius:8px;font-size:.85rem;font-weight:700;">Explore on Map</div>
+        <div style="padding:12px 28px;background:var(--navy);color:#fff;border-radius:8px;font-size:.85rem;font-weight:700;">Write a Review</div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="badge-chip">🏝️ Beach Bum</div>
+        <div class="badge-chip">⛰️ Climber</div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid #d7dfcf;border-radius:8px;font-size:.85rem;color:var(--ink-light);">Where to next?</div>
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid var(--blue);border-radius:8px;font-size:.85rem;color:var(--ink);">Search saved items… (focused)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 13 — KEY SCREENS / FINAL DESIGNS ══ -->
+<div class="section reveal">
+  <div class="section-label">13 — High-Fidelity Designs</div>
+  <h2 class="section-title">The Final<br>Designs</h2>
+  <p class="section-body">Key screens across the Explore Philippines platform — each solving a specific gap identified during research.</p>
+
+  <div class="screens-showcase">
+
+    <!-- Landing Page Desktop -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Marketing Site · Desktop Web</div>
+        <h3 class="screen-block-title">Landing Page</h3>
+        <p class="screen-block-desc">The desktop entry point — real photography hero, curated destination carousel, "More Than Just Islands" brand story, and traveler testimonials, closing with a tourism-board-backed footer for credibility.</p>
+        <ul class="screen-feature-list">
+          <li>Full-bleed photography hero with a single clear call-to-action</li>
+          <li>Curated Wonders carousel for quick destination browsing</li>
+          <li>Traveler testimonials placed before the footer to build trust</li>
+        </ul>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/poster.webp" alt="Explore Philippines desktop landing page" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Home + Profile -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Home & Profile · Mobile</div>
+        <h3 class="screen-block-title">Discover Home & Traveler Profile</h3>
+        <p class="screen-block-desc">The home screen leads with search and quick categories; the profile screen surfaces travel stats, badges, and settings — giving frequent users a reason to keep coming back.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/explore-home.webp" alt="Explore Philippines home / discover screen" loading="lazy">
+        <img class="screen-img" src="images/user-profile.webp" alt="Traveler profile screen with badges and stats" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Destination Detail + Community -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Destination & Community · Mobile</div>
+        <h3 class="screen-block-title">Palawan Destination & Community Vibes</h3>
+        <p class="screen-block-desc">The destination page bundles weather, cost, transport, tips, and a suggested itinerary. The community screen turns reviews into a browsable, photo-rich feed instead of a flat list of stars.</p>
+        <ul class="screen-feature-list">
+          <li>Practical info (temperature, water temp, flight time) shown upfront</li>
+          <li>Traveler tips for currency and local transport</li>
+          <li>Review Highlights tags surface common themes at a glance</li>
+        </ul>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/palawan-destination.webp" alt="Palawan destination detail screen" loading="lazy">
+        <img class="screen-img" src="images/travelers-voice.webp" alt="Community reviews / Travelers' Voice screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Saved Destinations -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Saved · Responsive View</div>
+        <h3 class="screen-block-title">Saved Destinations</h3>
+        <p class="screen-block-desc">On wider viewports, the saved list adopts a sidebar navigation pattern — letting travelers browse, sort, and compare favorites side-by-side while planning at home.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/saved-destinations.webp" alt="Saved destinations screen with sidebar navigation" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 14 — USABILITY TESTING ══ -->
+<div class="section reveal">
+  <div class="section-label">14 — Usability Testing</div>
+  <h2 class="section-title">Testing With<br>Real Travelers</h2>
+  <p class="section-body">Walkthroughs with domestic and first-time travelers on the discovery and review flows surfaced friction before the designs were finalized.</p>
+  <div class="usability-grid">
+    <div class="usability-card">
+      <h4>Issues Found</h4>
+      <ul>
+        <li>Practical info (currency, transport) felt buried below the fold</li>
+        <li>No way to tell if a review was recent or outdated</li>
+        <li>Saved list had no sort or filter options</li>
+        <li>Travel badges weren't explained anywhere</li>
+        <li>Hard to tell which reviews included photos</li>
+      </ul>
+    </div>
+    <div class="usability-card" style="grid-column:span 2;">
+      <h4>Improvements Made</h4>
+      <ul style="display:grid;grid-template-columns:1fr 1fr;gap:7px 32px;">
+        <li>Moved Traveler Tips higher, directly under the overview</li>
+        <li>Added visible timestamps and location tags to every review</li>
+        <li>Added Sort By and category filter chips to the saved list</li>
+        <li>Added badge tooltips explaining how each one is earned</li>
+        <li>Added a "With Photos" filter tab to the review feed</li>
+        <li>Added Review Highlight tags for faster scanning</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 15 — BEFORE & AFTER ══ -->
+<div class="section reveal">
+  <div class="section-label">15 — Before & After</div>
+  <h2 class="section-title">Before &<br>After</h2>
+  <div class="decisions-list">
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Destination pages listed practical info (weather, cost, transport) mixed into paragraphs of text, easy to miss on a first scan.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Pulled weather, water temperature, and flight time into a scannable stat row directly under the destination header.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Reviews were a flat list of star ratings with no way to filter by recency or by reviews that included photos.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added filter tabs (All Reviews, Recent, With Photos) and Review Highlight tags so travelers can scan for what matters to them.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">The saved list was a plain grid with no sorting, making it hard to compare more than a handful of destinations.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added sort and category controls, plus a responsive sidebar layout for comparing saved destinations on larger screens.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">The profile screen showed only a name and photo, giving frequent travelers no reason to keep contributing reviews.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added travel stats, a level indicator, and a set of earnable travel badges tied directly to app activity.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 16 — KEY TAKEAWAYS ══ -->
+<div class="section reveal">
+  <div class="section-label">16 — Key Takeaways</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+  <div class="takeaways-list">
+    <div class="takeaway">
+      <div class="takeaway-num">01</div>
+      <div class="takeaway-content">
+        <h4>Trust is a design problem, not just a content problem.</h4>
+        <p>Adding more reviews wasn't the fix — surfacing recency, photos, and context made the existing reviews feel far more credible.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">02</div>
+      <div class="takeaway-content">
+        <h4>Practical info deserves prime real estate.</h4>
+        <p>Moving weather, cost, and transport into a stat row above the fold did more for usability than any amount of persuasive copy below it.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">03</div>
+      <div class="takeaway-content">
+        <h4>Gamification only works when it's legible.</h4>
+        <p>Travel badges meant nothing until users could see how they were earned — a small tooltip did more for engagement than the badges themselves.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">04</div>
+      <div class="takeaway-content">
+        <h4>Real photography carries more weight than illustration.</h4>
+        <p>Every round of testing confirmed that authentic destination photography, not stock illustration, was what made travelers actually want to save a place.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Next Project</div>
+    <h2 class="cta-title">See More Work</h2>
+    <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+    <a href="designs.html" class="btn-primary">Back to Designs →</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2024 Kent John C. Domalaon · UI/UX Designer & Frontend Developer</p>
+</footer>
+
+<script src="design-explore.js"></script>
+</body>
+</html>

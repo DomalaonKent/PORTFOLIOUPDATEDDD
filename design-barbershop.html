@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Manila Grooming Co. — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-barbershop.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="designs.html" class="nav-logo">KG.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="designs.html" class="nav-back">← Back to Designs</a>
+</nav>
+
+<!-- ══ 01 — HERO ══ -->
+<section id="hero">
+  <div class="hero-inner reveal">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Case Study · UI/UX Design · Figma</div>
+      <h1 class="hero-title">
+        Manila<br>
+        <span class="accent-line">Grooming</span> Co.
+      </h1>
+      <p class="hero-desc">
+        A heritage barbershop website — bringing a century-old Manila grooming
+        tradition online, where every screen had to feel as considered and
+        old-world elegant as the chair itself.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">UI/UX Design</span>
+        <span class="tag">Hospitality</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Responsive Web</span>
+        <span class="tag">Booking Flow</span>
+        <span class="tag">Brand Identity</span>
+      </div>
+    </div>
+
+    <div class="hero-preview">
+      <img src="images/home-hero-crop.webp" alt="The Manila Grooming Co. homepage hero preview">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — PROJECT OVERVIEW ══ -->
+<div class="section reveal">
+  <div class="section-label">02 — Project Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <div class="info-grid">
+    <div class="info-block">
+      <span class="info-label-sm">Role</span>
+      <span class="info-value">UI/UX Designer</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Platform</span>
+      <span class="info-value">Responsive Web</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Tools</span>
+      <span class="info-value">Figma</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Context</span>
+      <span class="info-value">Personal / Concept Project</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Duration</span>
+      <span class="info-value">3–4 weeks · 2024–2025</span>
+    </div>
+  </div>
+  <div style="margin-top:40px;">
+    <div class="info-label-sm" style="margin-bottom:16px;">My Responsibilities</div>
+    <div class="resp-grid">
+      <div class="resp-pill">User Research</div>
+      <div class="resp-pill">User Flow</div>
+      <div class="resp-pill">Wireframing</div>
+      <div class="resp-pill">UI Design</div>
+      <div class="resp-pill">Prototyping</div>
+      <div class="resp-pill">Design System</div>
+      <div class="resp-pill">Usability Testing</div>
+      <div class="resp-pill">High-Fidelity Design</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — THE PROBLEM ══ -->
+<div class="section reveal">
+  <div class="section-label">03 — The Problem</div>
+  <h2 class="section-title">What Was<br>Broken</h2>
+  <p class="section-body">
+    A century-old barbershop with a genuinely premium in-person experience had a
+    website that looked like every other local barbershop template online —
+    generic layouts, stock photography, and a booking form bolted on as an afterthought.
+    <strong>None of it communicated the heritage, craft, or exclusivity that made the actual chair worth the wait.</strong>
+  </p>
+
+  <div style="margin-top:40px;background:var(--card-bg);border:1px solid rgba(184,137,46,.25);border-radius:16px;padding:32px;backdrop-filter:blur(8px);">
+    <div class="info-label-sm" style="margin-bottom:12px;">Problem Statement</div>
+    <p style="font-size:1.05rem;font-weight:600;color:var(--ink);line-height:1.6;font-style:italic;">
+      "How might we design a barbershop website that carries the same old-world craftsmanship as the shop itself, while still making it effortless to book the right service with the right barber?"
+    </p>
+  </div>
+
+  <div class="card-grid-3" style="margin-top:32px;">
+    <div class="card">
+      <div class="card-num">01</div>
+      <div class="card-title">Generic Visual Identity</div>
+      <div class="card-desc">The site used stock barbershop imagery that undersold the shop's actual century-old interior and craftsmanship.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <div class="card-title">Flat Service Descriptions</div>
+      <div class="card-desc">Services were listed as a plain price list, with no sense of ritual or story behind treatments like The Galleon Shave.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <div class="card-title">Anonymous Barbers</div>
+      <div class="card-desc">Customers had no way to see who they'd actually be seated with, despite each barber having a distinct specialty.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <div class="card-title">Clunky Booking Steps</div>
+      <div class="card-desc">Reservations required back-and-forth phone calls, with no clear online path from service to barber to confirmed slot.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">05</div>
+      <div class="card-title">No Sense of Heritage</div>
+      <div class="card-desc">The shop's 1920 founding story and old-Manila character were nowhere to be found on the digital experience.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">06</div>
+      <div class="card-title">Undifferentiated Premium Tier</div>
+      <div class="card-desc">The most exclusive offering, The Governor's Package, was priced the same visually as a standard trim — nothing set it apart.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — THE GOAL ══ -->
+<div class="section reveal">
+  <div class="section-label">04 — The Goal</div>
+  <h2 class="section-title">What We<br>Set Out to Build</h2>
+  <p class="section-body">Six design goals shaping a site that reads like the shop itself — deliberate, old-world, and quietly confident.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🪒</div>
+      <div class="goal-text">
+        <h4>Editorial, Heritage Photography</h4>
+        <p>Real interior and craft photography throughout, replacing stock imagery with the shop's actual sandalwood-and-brass character.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">✂️</div>
+      <div class="goal-text">
+        <h4>Service as Ritual, Not Line Item</h4>
+        <p>Each service told as a short story — what it includes, how long it takes, and what makes it distinct — not just a price.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🧔</div>
+      <div class="goal-text">
+        <h4>Named, Photographed Barbers</h4>
+        <p>A dedicated Barbers page with portraits, specialties, and years of craft — so customers can choose their chair with intention.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📅</div>
+      <div class="goal-text">
+        <h4>Guided 3-Step Reservation</h4>
+        <p>A clear Service → Barber → Reservation flow that replaces phone-tag with a confident, self-serve booking path.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🏛️</div>
+      <div class="goal-text">
+        <h4>Heritage Woven Throughout</h4>
+        <p>The shop's 1920 founding story and "since 1920" identity carried consistently from hero to footer, not confined to an About page.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">👑</div>
+      <div class="goal-text">
+        <h4>Visually Distinct Premium Tier</h4>
+        <p>The Governor's Package given its own framed, gold-bordered treatment — instantly recognizable as the top offering.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TARGET USERS ══ -->
+<div class="section reveal">
+  <div class="section-label">05 — Target Users</div>
+  <h2 class="section-title">Who We<br>Designed For</h2>
+  <p class="section-body">Three patron types — each drawn to a different part of the shop's old-world promise.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="persona-card">
+      <div class="persona-role-badge">Discerning Regular</div>
+      <div class="persona-name">Rafael Mendoza</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Business owner, late 30s. Visits monthly and wants to book his usual barber quickly without re-explaining preferences.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>No way to request a specific barber online</li>
+        <li>Rebooking requires the same phone call every time</li>
+        <li>Wants to know his usual barber's availability upfront</li>
+        <li>Values discretion and minimal back-and-forth</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">First-Time Visitor</div>
+      <div class="persona-name">Miguel Santos</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Young professional, mid-20s. Heard about the shop's reputation and wants to understand what makes it worth the price.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Unsure which service level is right for a first visit</li>
+        <li>Wants to see the actual space before committing</li>
+        <li>No context for why prices are higher than nearby shops</li>
+        <li>Doesn't know any of the barbers by name yet</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Gift Buyer</div>
+      <div class="persona-name">Isabel Cruz</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Booking The Governor's Package for her father's birthday, early 30s. Wants the experience to feel like a genuine occasion.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Hard to tell which package is the premium "occasion" option</li>
+        <li>Wants confirmation of what the package actually includes</li>
+        <li>Needs to book on someone else's behalf smoothly</li>
+        <li>Wants the booking itself to feel special, not transactional</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESEARCH ══ -->
+<div class="section reveal">
+  <div class="section-label">06 — User Research</div>
+  <h2 class="section-title">How We<br>Found the Gaps</h2>
+  <p class="section-body">Research centered on what made the in-person experience feel premium — and how little of that survived the trip online.</p>
+  <div class="card-grid-2" style="margin-top:56px;">
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">In-Shop Experience Audit</div>
+      <div class="card-desc" style="margin-top:12px;">Catalogued what made the physical space feel special — architecture, ritual, barber craft — to translate faithfully online.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Competitor Analysis</div>
+      <div class="card-desc" style="margin-top:12px;">Reviewed premium hospitality and heritage brand sites to see how old-world storytelling pairs with modern booking UX.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">User Persona Research</div>
+      <div class="card-desc" style="margin-top:12px;">Defined three patron types — Discerning Regular, First-Time Visitor, and Gift Buyer — each needing a different entry point into the story.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Key Insight</div>
+      <div class="card-desc" style="margin-top:12px;"><strong style="color:var(--ink);">Story justified price far better than a price list ever could.</strong> Once services were framed as rituals with real craft behind them, the premium positioning finally made sense.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 07 — USER PERSONA ══ -->
+<div class="section reveal">
+  <div class="section-label">07 — User Persona</div>
+  <h2 class="section-title">Primary<br>Personas</h2>
+  <p class="section-body">Three patron archetypes — each shaping a different part of the booking and storytelling experience.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:56px;">
+    <div style="background:var(--card-bg);border:1px solid rgba(184,137,46,.25);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Discerning Regular</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Rafael Mendoza</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 38 · Business Owner · Moderate tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Rebook his usual barber and service in seconds</li>
+        <li>Avoid repeating preferences on every visit</li>
+        <li>Reserve discreetly without a phone call</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>No saved preference or barber-request option</li>
+        <li>Booking always routes through a phone call</li>
+        <li>No visibility into his preferred barber's schedule</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(184,137,46,.25);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">First-Time Visitor</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Miguel Santos</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 26 · Software Engineer · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Understand what justifies the shop's pricing</li>
+        <li>Pick an appropriate first service confidently</li>
+        <li>See the actual space before walking in</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>No storytelling behind the higher price point</li>
+        <li>Services read like a plain, unranked list</li>
+        <li>No sense of the shop's interior or atmosphere</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(184,137,46,.25);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Gift Buyer</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Isabel Cruz</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 32 · Marketing Lead · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Identify the most premium package clearly</li>
+        <li>Confirm exactly what's included before gifting it</li>
+        <li>Book smoothly on behalf of someone else</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>The top-tier package looked identical to standard ones</li>
+        <li>Package inclusions weren't clearly itemized</li>
+        <li>Booking flow didn't accommodate gifting</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 08 — USER FLOW ══ -->
+<div class="section reveal">
+  <div class="section-label">08 — User Flow</div>
+  <h2 class="section-title">The Reservation<br>Journey</h2>
+  <p class="section-body">The core flow a patron follows from landing on the site to a confirmed chair.</p>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-dot">01</div>
+      <div class="flow-content">
+        <h4>Arrive at the Homepage</h4>
+        <p>Encounters the "Where Legacy Meets the Blade" hero and Signature Services before anything else.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">02</div>
+      <div class="flow-content">
+        <h4>Explore Services</h4>
+        <p>Reads through the storytelling on each ritual — The Intramuros Cut, The Galleon Shave, The Governor's Package.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">03</div>
+      <div class="flow-content">
+        <h4>Meet the Barbers</h4>
+        <p>Browses barber portraits and specialties to choose who they'd like in the chair.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">04</div>
+      <div class="flow-content">
+        <h4>Select a Service</h4>
+        <p>Starts the 3-step reservation flow by choosing from The Menu of Craft.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">05</div>
+      <div class="flow-content">
+        <h4>Choose a Barber & Time</h4>
+        <p>Picks a preferred barber and an available slot for the reservation.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">06</div>
+      <div class="flow-content">
+        <h4>Confirm the Reservation</h4>
+        <p>Reviews and confirms the booking, securing their chair at The Manila Grooming Co.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 09 — INFORMATION ARCHITECTURE ══ -->
+<div class="section reveal">
+  <div class="section-label">09 — Information Architecture</div>
+  <h2 class="section-title">Structuring<br>the Site</h2>
+  <p class="section-body">Core sections of the site, organized around discovering the craft before booking it.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="ia-card">
+      <div class="ia-label">Home</div>
+      <ul class="ia-list">
+        <li>Hero & heritage tagline</li>
+        <li>Signature services</li>
+        <li>Our Manila Sanctuary</li>
+        <li>Founding story</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Services</div>
+      <ul class="ia-list">
+        <li>Signature rituals</li>
+        <li>The Governor's Package</li>
+        <li>Ancillary refinements</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Barbers</div>
+      <ul class="ia-list">
+        <li>Master craftsmen profiles</li>
+        <li>Specialties & experience</li>
+        <li>Private lounge experience</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Appointment</div>
+      <ul class="ia-list">
+        <li>Step 1 — Service</li>
+        <li>Step 2 — Barber</li>
+        <li>Step 3 — Reservation</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Heritage / About</div>
+      <ul class="ia-list">
+        <li>1920 founding story</li>
+        <li>The Manila sanctuary</li>
+        <li>Craft & philosophy</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Footer & Contact</div>
+      <ul class="ia-list">
+        <li>Location & hours</li>
+        <li>Reserve CTA</li>
+        <li>Policies</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 10 — WIREFRAMES ══ -->
+<div class="section reveal">
+  <div class="section-label">10 — Wireframes</div>
+  <h2 class="section-title">Early<br>Structure</h2>
+  <p class="section-body">Low-fidelity wireframes helped validate how much storytelling a service page could carry before it slowed down the actual booking decision.</p>
+  <div class="wf-panel">
+    <div class="wf-label">Services Page — Wireframe Priorities</div>
+    <div class="wf-title">From Price List to Alternating Story Blocks</div>
+    <p class="wf-desc">Early drafts listed services in a flat table. Wireframing introduced alternating image-and-story blocks for each ritual, with The Governor's Package visually framed apart from the rest — giving the premium tier its own moment without disrupting the booking path.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 11 — DESIGN DIRECTION ══ -->
+<div class="section reveal">
+  <div class="section-label">11 — Design Direction</div>
+  <h2 class="section-title">Visual<br>Direction</h2>
+  <p class="section-body">An old-world, editorial visual language built on real photography, serif type, and restrained gold detailing.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🖤</div>
+      <div class="goal-text">
+        <h4>Charcoal + Antique Gold</h4>
+        <p>A near-black interface with warm antique gold accents — evoking brass fixtures and leather chairs rather than a generic barber-app palette.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">✒️</div>
+      <div class="goal-text">
+        <h4>Serif Display Type</h4>
+        <p>Playfair Display headlines paired with clean Inter body text — old-world elegance balanced with modern legibility.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📷</div>
+      <div class="goal-text">
+        <h4>Real Interior Photography</h4>
+        <p>Actual barber chairs, tiled floors, and brass mirrors replace generic stock photography throughout the site.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🔀</div>
+      <div class="goal-text">
+        <h4>Alternating Story Layout</h4>
+        <p>Service and screen showcases alternate image and text sides — mirroring the shop's own services page rhythm.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">👑</div>
+      <div class="goal-text">
+        <h4>Distinct Premium Framing</h4>
+        <p>The Governor's Package receives a gold-bordered card treatment, visually separating it from standard offerings.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Consistent Across Breakpoints</h4>
+        <p>The same restrained, editorial confidence carries from desktop browsing down to mobile reservation.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 12 — DESIGN SYSTEM ══ -->
+<div class="section reveal">
+  <div class="section-label">12 — Design System</div>
+  <h2 class="section-title">Design<br>System</h2>
+  <p class="section-body">The visual foundation keeping the homepage, services, and reservation flow consistent across the site.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;">
+
+    <div class="ds-card">
+      <div class="ds-label">Typography · Playfair Display + Inter</div>
+      <div class="type-showcase">
+        <div class="type-row"><span class="type-size-label">H1 · 48px Serif</span><span style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:800;letter-spacing:-.02em;color:var(--ink);">Where Legacy Meets the Blade</span></div>
+        <div class="type-row"><span class="type-size-label">H2 · 32px Serif</span><span style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:800;color:var(--ink);">Our Master Craftsmen</span></div>
+        <div class="type-row"><span class="type-size-label">H3 · 24px Serif Italic</span><span style="font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;font-weight:700;color:var(--ink);">The Menu of Craft</span></div>
+        <div class="type-row"><span class="type-size-label">Body · 16px Inter</span><span style="font-size:.9rem;font-weight:400;color:var(--ink-light);">A precision haircut including a consultation, neck shave, and artisan styling.</span></div>
+        <div class="type-row"><span class="type-size-label">Caption · 12px Inter</span><span style="font-size:.75rem;font-weight:400;color:var(--ink-light);">SINCE 1920</span></div>
+        <div class="type-row"><span class="type-size-label">Button · 14px Inter</span><span style="font-size:.85rem;font-weight:700;color:var(--ink);">Book Appointment</span></div>
+      </div>
+    </div>
+
+    <div class="ds-card">
+      <div class="ds-label">Color System</div>
+      <div class="color-swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#221A12;"></div><div class="swatch-name">Charcoal</div><div class="swatch-hex">#221A12</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#B8892E;"></div><div class="swatch-name">Antique Gold</div><div class="swatch-hex">#B8892E</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#D4AF63;"></div><div class="swatch-name">Light Gold</div><div class="swatch-hex">#D4AF63</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#8B5E2F;"></div><div class="swatch-name">Bronze</div><div class="swatch-hex">#8B5E2F</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F5F0E8;border:1px solid #e0e0e0;"></div><div class="swatch-name">Sand</div><div class="swatch-hex">#F5F0E8</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#3F9D7A;"></div><div class="swatch-name">Success</div><div class="swatch-hex">#3F9D7A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C6432A;"></div><div class="swatch-name">Alert</div><div class="swatch-hex">#C6432A</div></div>
+      </div>
+    </div>
+
+    <div class="ds-card" style="grid-column:span 2;">
+      <div class="ds-label">UI Components</div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:20px;">
+        <div style="padding:12px 28px;background:var(--blue);color:#1a1410;border-radius:4px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Book Appointment</div>
+        <div style="padding:12px 28px;background:transparent;border:2px solid var(--blue);color:var(--blue);border-radius:4px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">View Menu</div>
+        <div style="padding:12px 28px;background:var(--navy);color:#fff;border-radius:4px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Reserve</div>
+        <div class="badge-chip">✂️ Master Barber</div>
+        <div class="badge-chip">👑 Most Prestigious</div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid #ddd0b8;border-radius:4px;font-size:.85rem;color:var(--ink-light);">Preferred Date</div>
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid var(--blue);border-radius:4px;font-size:.85rem;color:var(--ink);">Preferred Barber (focused)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 13 — KEY SCREENS / FINAL DESIGNS (ALTERNATING) ══ -->
+<div class="section reveal">
+  <div class="section-label">13 — High-Fidelity Designs</div>
+  <h2 class="section-title">The Final<br>Designs</h2>
+  <p class="section-body">Key pages across The Manila Grooming Co. site — each shown alongside the problem it solves.</p>
+
+  <div class="screens-alternating">
+
+    <!-- Row 1: image left, text right -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/home.webp" alt="The Manila Grooming Co. homepage" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Home · Screen 01</div>
+        <h3 class="feature-text-title">Where Legacy Meets the Blade</h3>
+        <p class="feature-text-desc">The homepage opens with the shop's heritage tagline over real interior photography, establishing tone before a single service is listed.</p>
+        <ul class="feature-text-list">
+          <li>Full-bleed heritage photography sets the tone immediately</li>
+          <li>Signature Services previewed before the full menu</li>
+          <li>Founding story and "Secure Your Chair" CTA close the page</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row 2: text left, image right -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/services.webp" alt="The Manila Grooming Co. services page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Services · Screen 02</div>
+        <h3 class="feature-text-title">Noble Grooming for the Modern Ilustrado</h3>
+        <p class="feature-text-desc">Each service is framed as a ritual with its own story, alternating image and text so no two entries feel repetitive — and The Governor's Package is set apart with a gold-bordered card.</p>
+        <ul class="feature-text-list">
+          <li>Alternating layout mirrors the shop's own editorial rhythm</li>
+          <li>Duration and price shown clearly beside every ritual</li>
+          <li>Premium package visually distinguished from standard services</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row 3: image left, text right -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/barbers.webp" alt="The Manila Grooming Co. barbers page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Barbers · Screen 03</div>
+        <h3 class="feature-text-title">Our Master Craftsmen</h3>
+        <p class="feature-text-desc">Named barber profiles with portrait, specialty, and years of experience give patrons enough to choose their chair with intention, not chance.</p>
+        <ul class="feature-text-list">
+          <li>Portrait, title, and specialty shown for every barber</li>
+          <li>Direct "Book Appointment" action on each profile card</li>
+          <li>Private Lounge Experience offered for discreet sessions</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row 4: text left, image right -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/appointment.webp" alt="The Manila Grooming Co. appointment booking screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Appointment · Screen 04</div>
+        <h3 class="feature-text-title">The Menu of Craft</h3>
+        <p class="feature-text-desc">A clear 3-step reservation flow — Service, Barber, Reservation — replaces phone-tag booking with a guided path patrons can complete on their own.</p>
+        <ul class="feature-text-list">
+          <li>Persistent step indicator across the full booking flow</li>
+          <li>Service cards show price and duration upfront</li>
+          <li>Selection carries through to barber and time-slot steps</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row 5: image left, text right -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/about.webp" alt="The Manila Grooming Co. about / heritage page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Heritage · Screen 05</div>
+        <h3 class="feature-text-title">A Century of Craft</h3>
+        <p class="feature-text-desc">The About page carries the shop's 1920 founding story and philosophy, giving skeptical first-time visitors the context that justifies the premium experience.</p>
+        <ul class="feature-text-list">
+          <li>Founding story told through real, editorial photography</li>
+          <li>Philosophy and values presented before any sales language</li>
+          <li>Consistent gold-and-charcoal identity carried to the footer</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 14 — USABILITY TESTING ══ -->
+<div class="section reveal">
+  <div class="section-label">14 — Usability Testing</div>
+  <h2 class="section-title">Testing With<br>Real Patrons</h2>
+  <p class="section-body">Walkthroughs with first-time and regular patrons on the services and booking flow surfaced hesitation before the designs were finalized.</p>
+  <div class="usability-grid">
+    <div class="usability-card">
+      <h4>Issues Found</h4>
+      <ul>
+        <li>The Governor's Package didn't stand out enough on first scan</li>
+        <li>No way to request a specific barber during booking</li>
+        <li>Barber specialties felt vague without concrete examples</li>
+        <li>Reservation step indicator wasn't visible while scrolling</li>
+        <li>Heritage story felt disconnected from the booking pages</li>
+      </ul>
+    </div>
+    <div class="usability-card" style="grid-column:span 2;">
+      <h4>Improvements Made</h4>
+      <ul style="display:grid;grid-template-columns:1fr 1fr;gap:7px 32px;">
+        <li>Added a gold border and "Most Prestigious" tag to the top package</li>
+        <li>Added barber selection as a dedicated step in the booking flow</li>
+        <li>Rewrote barber specialties with concrete signature techniques</li>
+        <li>Made the 3-step indicator persistent throughout booking</li>
+        <li>Carried "Since 1920" heritage cues into the appointment flow</li>
+        <li>Added a Private Lounge callout for discretion-focused patrons</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 15 — BEFORE & AFTER ══ -->
+<div class="section reveal">
+  <div class="section-label">15 — Before & After</div>
+  <h2 class="section-title">Before &<br>After</h2>
+  <div class="decisions-list">
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Services were listed as a flat price table, with no distinction between a quick trim and the shop's most premium offering.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Reframed each service as a short ritual story with alternating imagery, and gave The Governor's Package a distinct gold-bordered card.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Barbers were unnamed and unseen — patrons had no way to choose who they'd actually be seated with.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added a dedicated Barbers page with named portraits, specialties, and years of experience for each craftsman.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Booking required a phone call, with no way to see service options or barber availability beforehand.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Built a guided 3-step Service → Barber → Reservation flow that patrons can complete entirely on their own.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">The shop's 1920 heritage story was confined to a single paragraph, disconnected from the rest of the site.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Carried heritage cues — serif type, "Since 1920," gold detailing — consistently from the homepage through the booking flow.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 16 — KEY TAKEAWAYS ══ -->
+<div class="section reveal">
+  <div class="section-label">16 — Key Takeaways</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+  <div class="takeaways-list">
+    <div class="takeaway">
+      <div class="takeaway-num">01</div>
+      <div class="takeaway-content">
+        <h4>Story justifies price better than a price list does.</h4>
+        <p>Once each service carried a short narrative about its craft, the shop's premium pricing stopped needing to be explained — it simply made sense.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">02</div>
+      <div class="takeaway-content">
+        <h4>Alternating layout keeps a long page feeling curated.</h4>
+        <p>Zigzagging image and text across the services and final-designs sections stopped the page from feeling like a repetitive scroll of identical blocks.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">03</div>
+      <div class="takeaway-content">
+        <h4>Anonymity undermines trust in service businesses.</h4>
+        <p>Naming and photographing the barbers did more for booking confidence than any amount of copy describing "expert craftsmanship."</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">04</div>
+      <div class="takeaway-content">
+        <h4>A visual identity can carry a brand's history.</h4>
+        <p>Serif type, restrained gold, and real interior photography did more to communicate "since 1920" than any amount of text on an About page.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Next Project</div>
+    <h2 class="cta-title">See More Work</h2>
+    <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+    <a href="designs.html" class="btn-primary">Back to Designs →</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2024 Kent John C. Domalaon · UI/UX Designer & Frontend Developer</p>
+</footer>
+
+<script src="design-barbershop.js"></script>
+</body>
+</html>

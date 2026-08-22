@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LTMS Portal — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-lto.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="designs.html" class="nav-logo">KG.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="designs.html" class="nav-back">← Back to Designs</a>
+</nav>
+
+<!-- ══ 01 — HERO ══ -->
+<section id="hero">
+  <div class="hero-inner reveal">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Case Study · UI/UX Design · Figma</div>
+      <h1 class="hero-title">
+        LTMS<br>
+        <span class="accent-line">Portal</span><br>
+        Redesign
+      </h1>
+      <p class="hero-desc">
+        A citizen-facing redesign of the Land Transportation Management System (LTMS) —
+        simplifying license renewal, vehicle registration, and violation payments into
+        a guided digital experience for Filipino motorists.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">UI/UX Design</span>
+        <span class="tag">Government Portal</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Web Application</span>
+        <span class="tag">Multi-step Flows</span>
+        <span class="tag">Accessibility</span>
+      </div>
+    </div>
+
+    <div class="hero-preview">
+      <img src="images/dashboard.webp" alt="LTMS Portal dashboard preview">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — PROJECT OVERVIEW ══ -->
+<div class="section reveal">
+  <div class="section-label">02 — Project Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <div class="info-grid">
+    <div class="info-block">
+      <span class="info-label-sm">Role</span>
+      <span class="info-value">UI/UX Designer</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Platform</span>
+      <span class="info-value">Web Application</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Tools</span>
+      <span class="info-value">Figma</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Context</span>
+      <span class="info-value">Personal / Concept Redesign</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Duration</span>
+      <span class="info-value">2–3 months · 2024–2025</span>
+    </div>
+  </div>
+  <div style="margin-top:40px;">
+    <div class="info-label-sm" style="margin-bottom:16px;">My Responsibilities</div>
+    <div class="resp-grid">
+      <div class="resp-pill">User Research</div>
+      <div class="resp-pill">User Flow</div>
+      <div class="resp-pill">Wireframing</div>
+      <div class="resp-pill">UI Design</div>
+      <div class="resp-pill">Prototyping</div>
+      <div class="resp-pill">Design System</div>
+      <div class="resp-pill">Usability Testing</div>
+      <div class="resp-pill">High-Fidelity Design</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — THE PROBLEM ══ -->
+<div class="section reveal">
+  <div class="section-label">03 — The Problem</div>
+  <h2 class="section-title">What Was<br>Broken</h2>
+  <p class="section-body">
+    The existing LTO process for renewals, registrations, and violation payments relies heavily on
+    long queues, manual paperwork, and confusing walk-in procedures.
+    <strong>Motorists had no clear digital way to track requirements, book appointments, or pay online — turning routine transactions into full-day errands.</strong>
+  </p>
+
+  <div style="margin-top:40px;background:var(--card-bg);border:1px solid rgba(27,79,191,.2);border-radius:16px;padding:32px;backdrop-filter:blur(8px);">
+    <div class="info-label-sm" style="margin-bottom:12px;">Problem Statement</div>
+    <p style="font-size:1.05rem;font-weight:600;color:var(--ink);line-height:1.6;font-style:italic;">
+      "How might we design a digital LTMS portal that lets motorists renew licenses, register vehicles,
+      and settle violations without the confusion and wasted time of the walk-in process?"
+    </p>
+  </div>
+
+  <div class="card-grid-3" style="margin-top:32px;">
+    <div class="card">
+      <div class="card-num">01</div>
+      <div class="card-title">No Guided Process</div>
+      <div class="card-desc">Renewal and registration steps weren't clearly sequenced, leaving first-time applicants unsure what to prepare or where to start.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <div class="card-title">Manual, Queue-Based Transactions</div>
+      <div class="card-desc">Appointments, payments, and document submission all required physical presence — with no way to track status remotely.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <div class="card-title">Scattered Requirements</div>
+      <div class="card-desc">Requirements for licenses, permits, and transfers were spread across different offices and forms, with no single source of truth.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <div class="card-title">Confusing Violation Records</div>
+      <div class="card-desc">Motorists had no easy way to check outstanding violations, apprehension status, or required payments before renewing.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">05</div>
+      <div class="card-title">No Appointment System</div>
+      <div class="card-desc">Without scheduled slots, offices were overwhelmed with walk-ins, leading to long lines and unpredictable wait times.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">06</div>
+      <div class="card-title">Disjointed CDE / Exam Flow</div>
+      <div class="card-desc">Online CDE seminars and driver's exams lacked a clear, structured interface — instructions and results felt disconnected from the rest of the portal.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — THE GOAL ══ -->
+<div class="section reveal">
+  <div class="section-label">04 — The Goal</div>
+  <h2 class="section-title">What We<br>Set Out to Build</h2>
+  <p class="section-body">Five design goals that directly address LTMS's core usability and process gaps.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🚗</div>
+      <div class="goal-text">
+        <h4>Guided Multi-Step Transactions</h4>
+        <p>Break license renewal, registration, and permit applications into clear, sequential steps with progress indicators at every stage.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📅</div>
+      <div class="goal-text">
+        <h4>Appointment Booking</h4>
+        <p>Let motorists pick a branch, date, and time slot online — replacing first-come, first-served queues with predictable scheduling.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">💳</div>
+      <div class="goal-text">
+        <h4>Unified Payments</h4>
+        <p>Consolidate driver's license fees, vehicle registration, and violation payments into one consistent, trustworthy checkout flow.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🪪</div>
+      <div class="goal-text">
+        <h4>Transparent Status Tracking</h4>
+        <p>Give users a dashboard to see application status, upcoming appointments, and outstanding violations at a glance.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🎨</div>
+      <div class="goal-text">
+        <h4>Trustworthy Government Identity</h4>
+        <p>Establish a clean navy-and-blue visual system that signals credibility and reliability, appropriate for a national government platform.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Responsive & Consistent</h4>
+        <p>Ensure the portal works cleanly across desktop and mobile — motorists check violations and appointments from anywhere.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TARGET USERS ══ -->
+<div class="section reveal">
+  <div class="section-label">05 — Target Users</div>
+  <h2 class="section-title">Who We<br>Designed For</h2>
+  <p class="section-body">Three motorist types — each with different transaction needs and levels of comfort with digital systems.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="persona-card">
+      <div class="persona-role-badge">New Driver</div>
+      <div class="persona-name">Miguel Santos</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">First-time applicant, early 20s. Needs a clear, step-by-step path through the student permit and CDE exam process without confusion.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Doesn't know the full requirement list upfront</li>
+        <li>Unsure how CDE seminars connect to the exam</li>
+        <li>Anxious about long queues on exam day</li>
+        <li>Wants proof of progress at each step</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Renewing Motorist</div>
+      <div class="persona-name">Grace Villareal</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Working professional, 30s. Renews her license and OR/CR yearly. Needs speed — she can't afford to lose a workday to a branch visit.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>No way to book a specific time slot</li>
+        <li>Repeats the same paperwork every renewal</li>
+        <li>Can't verify if she has unpaid violations first</li>
+        <li>Wants a digital receipt and confirmation</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Vehicle Owner</div>
+      <div class="persona-name">Ramon Cruz</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Small fleet owner, 40s. Manages transfers, change of color, and duplicate OR/CR requests for several vehicles at once.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Juggles multiple vehicle transactions manually</li>
+        <li>No dashboard to track each vehicle's status</li>
+        <li>Confusing distinction between transaction types</li>
+        <li>Needs clear document checklists per transaction</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESEARCH ══ -->
+<div class="section reveal">
+  <div class="section-label">06 — User Research</div>
+  <h2 class="section-title">How We<br>Found the Gaps</h2>
+  <p class="section-body">Research focused on understanding how motorists actually navigate LTO transactions today — and where the process breaks down.</p>
+  <div class="card-grid-2" style="margin-top:56px;">
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Process Mapping</div>
+      <div class="card-desc" style="margin-top:12px;">Mapped the full walk-in journey for license renewal, registration, and violation settlement to identify every point of friction and wasted time.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Competitor Analysis</div>
+      <div class="card-desc" style="margin-top:12px;">Reviewed other government e-service portals to understand patterns for appointment booking, status tracking, and payment flows that felt trustworthy.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">User Persona Research</div>
+      <div class="card-desc" style="margin-top:12px;">Defined three motorist types — New Driver, Renewing Motorist, and Vehicle Owner — each shaping which transactions needed the clearest guidance.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Key Insight</div>
+      <div class="card-desc" style="margin-top:12px;"><strong style="color:var(--ink);">Uncertainty, not the paperwork itself, was the biggest source of frustration.</strong> Motorists needed to always know what step they were on, what came next, and what was left to prepare.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 07 — USER PERSONA ══ -->
+<div class="section reveal">
+  <div class="section-label">07 — User Persona</div>
+  <h2 class="section-title">Primary<br>Personas</h2>
+  <p class="section-body">Three motorist archetypes — each defining a key transaction flow within the portal.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:56px;">
+    <div style="background:var(--card-bg);border:1px solid rgba(27,79,191,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">New Driver</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Miguel Santos</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 22 · Student · Intermediate tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Complete the student permit process end-to-end</li>
+        <li>Understand CDE seminar and exam requirements</li>
+        <li>Track progress toward getting a license</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>No single checklist for all requirements</li>
+        <li>Exam scheduling feels disconnected from the rest</li>
+        <li>Unclear what happens after passing the exam</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(27,79,191,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Renewing Motorist</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Grace Villareal</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 33 · Marketing Manager · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Book an appointment slot ahead of time</li>
+        <li>Check for unpaid violations before renewing</li>
+        <li>Pay and confirm everything online</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Walk-in-only appointment system</li>
+        <li>No digital record of past renewals</li>
+        <li>Uncertainty over which fees apply to her</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(27,79,191,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Vehicle Owner</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Ramon Cruz</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 44 · Small Business Owner · Moderate tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Manage transfer, change of color, duplicate OR/CR</li>
+        <li>Track multiple vehicle transactions at once</li>
+        <li>Access clear document checklists per transaction</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>No unified view across his vehicles</li>
+        <li>Transaction types aren't clearly differentiated</li>
+        <li>Repeats identity verification for each request</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 08 — USER FLOW ══ -->
+<div class="section reveal">
+  <div class="section-label">08 — User Flow</div>
+  <h2 class="section-title">The Renewal<br>Journey</h2>
+  <p class="section-body">The core flow motorists follow when renewing a driver's license — from selecting a transaction type to receiving confirmation.</p>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-dot">01</div>
+      <div class="flow-content">
+        <h4>Select Transaction Type</h4>
+        <p>User logs in and chooses "Renew License" from the dashboard's transaction categories.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">02</div>
+      <div class="flow-content">
+        <h4>Choose Vehicle / License Class</h4>
+        <p>Confirms the license class and current details on file before proceeding.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">03</div>
+      <div class="flow-content">
+        <h4>Review Requirements & Documents</h4>
+        <p>Portal displays a checklist of required documents and medical/CDE status based on the user's profile.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">04</div>
+      <div class="flow-content">
+        <h4>Pick Appointment Slot</h4>
+        <p>User selects a branch, available date, and time — avoiding the walk-in queue entirely.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">05</div>
+      <div class="flow-content">
+        <h4>Pay Online</h4>
+        <p>Fees are calculated automatically and paid through the integrated checkout.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">06</div>
+      <div class="flow-content">
+        <h4>Receive Confirmation</h4>
+        <p>A digital receipt and appointment confirmation appear on the dashboard and are ready for the branch visit.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 08B — INFORMATION ARCHITECTURE ══ -->
+<div class="section reveal">
+  <div class="section-label">09 — Information Architecture</div>
+  <h2 class="section-title">Structuring<br>the Portal</h2>
+  <p class="section-body">Core sections of the LTMS Portal, organized around what motorists need to do rather than internal LTO department structure.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="ia-card">
+      <div class="ia-label">Dashboard</div>
+      <ul class="ia-list">
+        <li>Active applications</li>
+        <li>Upcoming appointments</li>
+        <li>Outstanding violations</li>
+        <li>Quick transaction shortcuts</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">License Transactions</div>
+      <ul class="ia-list">
+        <li>Student permit application</li>
+        <li>License renewal</li>
+        <li>Change of classification</li>
+        <li>CDE exam & results</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Vehicle Transactions</div>
+      <ul class="ia-list">
+        <li>Transfer of ownership</li>
+        <li>Change of color</li>
+        <li>Duplicate OR/CR</li>
+        <li>Registration renewal</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Appointments</div>
+      <ul class="ia-list">
+        <li>Book new appointment</li>
+        <li>Reschedule / cancel</li>
+        <li>Branch & slot selection</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Payments</div>
+      <ul class="ia-list">
+        <li>License & permit fees</li>
+        <li>Vehicle registration fees</li>
+        <li>Violation payments</li>
+        <li>Digital receipts</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Profile & Records</div>
+      <ul class="ia-list">
+        <li>Personal information</li>
+        <li>Violation history</li>
+        <li>Transaction history</li>
+        <li>Registered vehicles</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 10 — WIREFRAMES ══ -->
+<div class="section reveal">
+  <div class="section-label">10 — Wireframes</div>
+  <h2 class="section-title">Early<br>Structure</h2>
+  <p class="section-body">Low-fidelity wireframes helped validate the step order for multi-step transactions before moving into visual design.</p>
+  <div class="wf-panel">
+    <div class="wf-label">Renewal Flow — Wireframe Priorities</div>
+    <div class="wf-title">From 9 Loose Steps to 5 Guided Ones</div>
+    <p class="wf-desc">Early flows tried to surface every field at once. Wireframing forced a reduction to five clear stages — vehicle/class selection, requirements, appointment, payment, and confirmation — each with a visible stepper so users always know where they stand.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 11 — DESIGN DIRECTION ══ -->
+<div class="section reveal">
+  <div class="section-label">11 — Design Direction</div>
+  <h2 class="section-title">Visual<br>Direction</h2>
+  <p class="section-body">A clean, trustworthy visual language built to communicate credibility and clarity for a national government platform.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🔵</div>
+      <div class="goal-text">
+        <h4>Navy + Government Blue</h4>
+        <p>The primary palette draws from the Philippine government's civic identity — navy signals authority, blue signals accessibility and trust.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🧭</div>
+      <div class="goal-text">
+        <h4>Always-Visible Progress</h4>
+        <p>Every multi-step transaction shows a persistent stepper, so users are never lost mid-process.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📐</div>
+      <div class="goal-text">
+        <h4>Structured Card Layouts</h4>
+        <p>Transactions, requirements, and violations are grouped into clean cards — scannable at a glance, even for less tech-savvy users.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🔤</div>
+      <div class="goal-text">
+        <h4>Clear Typographic Hierarchy</h4>
+        <p>Bold headings for transaction stages, plain-language body copy for instructions — minimizing bureaucratic jargon.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">✅</div>
+      <div class="goal-text">
+        <h4>Status-First Feedback</h4>
+        <p>Color-coded status badges (pending, approved, needs action) give instant clarity on every application and payment.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Mobile-Ready</h4>
+        <p>Motorists check violations and appointments on the go, so every core screen was designed responsive from the start.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 12 — DESIGN SYSTEM ══ -->
+<div class="section reveal">
+  <div class="section-label">12 — Design System</div>
+  <h2 class="section-title">Design<br>System</h2>
+  <p class="section-body">The visual foundation that keeps license, vehicle, and payment flows visually consistent across the portal.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;">
+
+    <div class="ds-card">
+      <div class="ds-label">Typography · Inter</div>
+      <div class="type-showcase">
+        <div class="type-row"><span class="type-size-label">H1 · 48px Bold</span><span style="font-size:1.6rem;font-weight:900;letter-spacing:-.03em;color:var(--ink);">LTMS PORTAL</span></div>
+        <div class="type-row"><span class="type-size-label">H2 · 32px Bold</span><span style="font-size:1.25rem;font-weight:800;color:var(--ink);">Renew Your License</span></div>
+        <div class="type-row"><span class="type-size-label">H3 · 24px SemiBold</span><span style="font-size:1rem;font-weight:700;color:var(--ink);">Step 3 of 5 — Documents</span></div>
+        <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;font-weight:400;color:var(--ink-light);">Upload a clear photo of your valid ID and medical certificate.</span></div>
+        <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.75rem;font-weight:400;color:var(--ink-light);">Last updated: January 2025</span></div>
+        <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;color:var(--ink);">Book Appointment →</span></div>
+      </div>
+    </div>
+
+    <div class="ds-card">
+      <div class="ds-label">Color System</div>
+      <div class="color-swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#0B2545;"></div><div class="swatch-name">Navy</div><div class="swatch-hex">#0B2545</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#1B4FBF;"></div><div class="swatch-name">Blue</div><div class="swatch-hex">#1B4FBF</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#3E72E0;"></div><div class="swatch-name">Blue Light</div><div class="swatch-hex">#3E72E0</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C4142F;"></div><div class="swatch-name">Alert Red</div><div class="swatch-hex">#C4142F</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#E0A527;"></div><div class="swatch-name">Gold Accent</div><div class="swatch-hex">#E0A527</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#22C55E;"></div><div class="swatch-name">Success</div><div class="swatch-hex">#22C55E</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#EF4444;"></div><div class="swatch-name">Error</div><div class="swatch-hex">#EF4444</div></div>
+      </div>
+    </div>
+
+    <div class="ds-card" style="grid-column:span 2;">
+      <div class="ds-label">UI Components</div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:20px;">
+        <div style="padding:12px 28px;background:var(--blue);color:#fff;border-radius:8px;font-size:.85rem;font-weight:700;">Book Appointment</div>
+        <div style="padding:12px 28px;background:transparent;border:2px solid var(--blue);color:var(--blue);border-radius:8px;font-size:.85rem;font-weight:700;">View Requirements</div>
+        <div style="padding:12px 28px;background:var(--navy);color:#fff;border-radius:8px;font-size:.85rem;font-weight:700;">Pay Now</div>
+        <div style="padding:6px 14px;background:rgba(34,197,94,.12);color:#178a4c;border-radius:4px;font-size:.72rem;font-weight:700;border:1px solid rgba(34,197,94,.25);">Approved</div>
+        <div style="padding:6px 14px;background:rgba(224,165,39,.15);color:#8a6a13;border-radius:4px;font-size:.72rem;font-weight:700;border:1px solid rgba(224,165,39,.3);">Pending</div>
+        <div style="padding:6px 14px;background:rgba(196,20,47,.1);color:var(--red);border-radius:4px;font-size:.72rem;font-weight:700;border:1px solid rgba(196,20,47,.25);">Needs Action</div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid #d7dfef;border-radius:8px;font-size:.85rem;color:var(--ink-light);">License Number</div>
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid var(--blue);border-radius:8px;font-size:.85rem;color:var(--ink);">Branch (focused)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 13 — KEY SCREENS / FINAL DESIGNS ══ -->
+<div class="section reveal">
+  <div class="section-label">13 — High-Fidelity Designs</div>
+  <h2 class="section-title">The Final<br>Designs</h2>
+  <p class="section-body">Key screens across the LTMS Portal — each solving a specific gap identified during research.</p>
+
+  <div class="screens-showcase">
+
+    <!-- Landing / Login / Register -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Public Site · Onboarding</div>
+        <h3 class="screen-block-title">Landing, Login & Registration</h3>
+        <p class="screen-block-desc">The first impression establishes the portal as an official, trustworthy platform — with a clear path into login or account creation before any transaction begins.</p>
+        <ul class="screen-feature-list">
+          <li>Navy hero with clear call-to-action for creating an account</li>
+          <li>Simple, distraction-free login form</li>
+          <li>Two-step registration collecting only what's needed upfront</li>
+        </ul>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/landing-page.webp" alt="LTMS Portal landing page" loading="lazy">
+        <img class="screen-img" src="images/login-page.webp" alt="LTMS Portal login page" loading="lazy">
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/register-page-1.webp" alt="LTMS Portal registration step 1" loading="lazy">
+        <img class="screen-img" src="images/register-page-2.webp" alt="LTMS Portal registration step 2" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Dashboard · Screen 05</div>
+        <h3 class="screen-block-title">Dashboard</h3>
+        <p class="screen-block-desc">The command center after login — surfacing active applications, upcoming appointments, and outstanding violations before the user even searches for them.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/dashboard.webp" alt="LTMS Portal dashboard" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Student Permit -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">License Transactions · Screen 06–07</div>
+        <h3 class="screen-block-title">Student Permit Application</h3>
+        <p class="screen-block-desc">A guided application for first-time applicants, ending in a clear confirmation screen so new drivers know exactly what happens next.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/student-permit-application.webp" alt="Student permit application form" loading="lazy">
+        <img class="screen-img" src="images/student-permit-success.webp" alt="Student permit success confirmation" loading="lazy">
+      </div>
+    </div>
+
+    <!-- CDE Exam -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">License Transactions · Screen 08–09</div>
+        <h3 class="screen-block-title">CDE Online Exam</h3>
+        <p class="screen-block-desc">Instructions and results for the Comprehensive Driver's Education exam are folded into the same guided experience as the rest of the license flow, instead of feeling like a separate system.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/cde-exam-instructions.webp" alt="CDE online exam instructions" loading="lazy">
+        <img class="screen-img" src="images/exam-result-passed.webp" alt="CDE exam result passed" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Renewal Flow -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">License Renewal · Screen 10–14</div>
+        <h3 class="screen-block-title">License Renewal — Full Flow</h3>
+        <p class="screen-block-desc">The centerpiece flow of the redesign: five clearly sequenced steps from vehicle/class selection through payment and receipt, each with a visible progress stepper.</p>
+        <ul class="screen-feature-list">
+          <li>Step 1 — select license class for renewal</li>
+          <li>Step 2 — choose renewal type</li>
+          <li>Step 3 — review details and upload documents</li>
+          <li>Step 4 — pay fees online</li>
+          <li>Step 5 — receipt and appointment confirmation</li>
+        </ul>
+      </div>
+      <div class="screen-three-col">
+        <img class="screen-img" src="images/renewal-step1.webp" alt="Renewal flow step 1" loading="lazy">
+        <img class="screen-img" src="images/renewal-step2.webp" alt="Renewal flow step 2" loading="lazy">
+        <img class="screen-img" src="images/renewal-step3.webp" alt="Renewal flow step 3" loading="lazy">
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/renewal-step4.webp" alt="Renewal flow step 4 — payment" loading="lazy">
+        <img class="screen-img" src="images/renewal-step5.webp" alt="Renewal flow step 5 — receipt" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Vehicle transactions -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Vehicle Transactions · Screen 15–18</div>
+        <h3 class="screen-block-title">Vehicle Transactions</h3>
+        <p class="screen-block-desc">Transfer of ownership, change of color, duplicate OR/CR, and new driver's license requests all follow the same predictable card-based pattern, so switching between transaction types feels familiar.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/transfer-ownership.webp" alt="Transfer of ownership screen" loading="lazy">
+        <img class="screen-img" src="images/change-color.webp" alt="Change of color screen" loading="lazy">
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/duplicate-orcr.webp" alt="Duplicate OR/CR request screen" loading="lazy">
+        <img class="screen-img" src="images/new-drivers-license.webp" alt="New driver's license request screen" loading="lazy">
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/classification-change.webp" alt="License classification change screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Appointments -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Appointments · Screen 19–21</div>
+        <h3 class="screen-block-title">Appointment Booking</h3>
+        <p class="screen-block-desc">Replacing the walk-in queue: motorists browse open slots by branch and transaction type, removing the single biggest source of wasted time in the old process.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/appointment-list.webp" alt="Appointment list screen" loading="lazy">
+        <img class="screen-img" src="images/appointment-vehicle-transactions.webp" alt="Vehicle transaction appointment booking" loading="lazy">
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/appointment-license-transaction.webp" alt="License transaction appointment booking" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Payments & Violations -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Payments & Records · Screen 22–24</div>
+        <h3 class="screen-block-title">Payments, Violations & Profile</h3>
+        <p class="screen-block-desc">A unified checkout for driver's license and vehicle registration fees, a clear violation record, and a profile hub tying every transaction back to one motorist identity.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/payments-dl.webp" alt="Driver's license payment screen" loading="lazy">
+        <img class="screen-img" src="images/payments-vr.webp" alt="Vehicle registration payment screen" loading="lazy">
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/violations.webp" alt="Violation record screen" loading="lazy">
+        <img class="screen-img" src="images/profile.webp" alt="User profile screen" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 14 — USABILITY TESTING ══ -->
+<div class="section reveal">
+  <div class="section-label">14 — Usability Testing</div>
+  <h2 class="section-title">Testing With<br>Real Motorists</h2>
+  <p class="section-body">Walkthroughs with prospective users on the renewal and appointment flows surfaced friction points before the designs were finalized.</p>
+  <div class="usability-grid">
+    <div class="usability-card">
+      <h4>Issues Found</h4>
+      <ul>
+        <li>Requirement checklist felt buried under other content</li>
+        <li>Appointment slots didn't show branch distance or travel time</li>
+        <li>Payment step lacked a clear fee breakdown before checkout</li>
+        <li>Violation status used unclear status labels</li>
+        <li>Dashboard didn't distinguish license vs. vehicle transactions</li>
+      </ul>
+    </div>
+    <div class="usability-card" style="grid-column:span 2;">
+      <h4>Improvements Made</h4>
+      <ul style="display:grid;grid-template-columns:1fr 1fr;gap:7px 32px;">
+        <li>Moved the requirement checklist to the top of each transaction step</li>
+        <li>Added branch address and distance indicators to appointment slots</li>
+        <li>Added an itemized fee breakdown before the pay button</li>
+        <li>Replaced status labels with color-coded, plain-language badges</li>
+        <li>Split the dashboard into distinct license and vehicle sections</li>
+        <li>Added a persistent stepper across every multi-step flow</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 15 — BEFORE & AFTER ══ -->
+<div class="section reveal">
+  <div class="section-label">15 — Before & After</div>
+  <h2 class="section-title">Before &<br>After</h2>
+  <div class="decisions-list">
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Renewal and registration requirements were listed as a flat wall of text, with no indication of which steps had been completed.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Broke the process into a five-step flow with a persistent stepper, so users always see completed, current, and remaining steps.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Appointments were entirely walk-in — there was no way to reserve a time slot in advance.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added a branch and time-slot booking screen, letting motorists reserve a specific appointment before visiting in person.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Vehicle transactions (transfer, change of color, duplicate OR/CR) each looked and behaved differently, forcing users to relearn the interface each time.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Standardized all vehicle transactions onto one card-based pattern with the same document upload and review structure.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Violation records showed raw data with no clear indication of what was paid, unpaid, or contested.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added color-coded status badges and a direct "Pay Now" action tied to each individual violation record.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 16 — KEY TAKEAWAYS ══ -->
+<div class="section reveal">
+  <div class="section-label">16 — Key Takeaways</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+  <div class="takeaways-list">
+    <div class="takeaway">
+      <div class="takeaway-num">01</div>
+      <div class="takeaway-content">
+        <h4>Government portals need clarity more than novelty.</h4>
+        <p>Motorists weren't looking for a flashy interface — they wanted to know exactly what step they were on and what to do next. Every design decision was measured against "does this reduce confusion?" first.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">02</div>
+      <div class="takeaway-content">
+        <h4>A visible stepper does more work than good copy.</h4>
+        <p>Early drafts relied on written instructions to explain progress. Replacing that with a persistent, always-visible stepper component solved far more confusion than any amount of rewording.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">03</div>
+      <div class="takeaway-content">
+        <h4>Consistency across transaction types builds trust.</h4>
+        <p>Once every vehicle transaction shared the same card and document-upload pattern, usability testing showed users completing unfamiliar transactions with far more confidence — because the interface itself felt predictable.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">04</div>
+      <div class="takeaway-content">
+        <h4>Appointment booking is the highest-leverage feature.</h4>
+        <p>Of everything designed, replacing the walk-in queue with scheduled appointment slots addressed the single biggest complaint motorists raised during research — wasted time.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Next Project</div>
+    <h2 class="cta-title">See More Work</h2>
+    <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+    <a href="designs.html" class="btn-primary">Back to Designs →</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2024 Kent John C. Domalaon · UI/UX Designer & Frontend Developer</p>
+</footer>
+
+<script src="design-lto.js"></script>
+</body>
+</html>

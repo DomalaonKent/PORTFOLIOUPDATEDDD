@@ -1,210 +1,848 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lipstick — Designs — Kent John C. Domalaon</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luxe Lips — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-lipstick.css">
 </head>
 <body>
+<canvas id="constellation-canvas"></canvas>
+
 <nav>
-  <a href="index.html" class="nav-logo">KG.</a>
+  <a href="designs.html" class="nav-logo">KG.</a>
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#about">About</a></li>
-    <li><a href="designs.html" class="active">Designs</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
     <li><a href="projects.html">Projects</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="contact.html">Contact</a></li>
   </ul>
-  <button class="theme-btn" onclick="toggleTheme()">
-    <span class="theme-icon">🌙</span>
-    <span class="theme-label">Dark</span>
-  </button>
+  <a href="designs.html" class="nav-back">← Back to Designs</a>
 </nav>
-<div class="container">
 
-  <div class="detail-hero fade-up">
-    <a href="designs.html" class="back-link">← Back to Designs</a>
-    <h1 class="detail-title">Lipstick</h1>
-    <div class="detail-meta">
-      <span class="tag">Figma</span>
-      <span class="tag">E-Commerce</span>
-      <span class="tag">UI/UX</span>
-      <span class="tag">Web Design</span>
-    </div>
-    <p class="detail-desc">A sleek, elegant e-commerce UI design for a lipstick brand — crafted to evoke luxury and femininity through rich tones, refined typography, and an intuitive shopping experience.</p>
-  </div>
-
-  <div class="gallery fade-up">
-    <p class="section-label" style="margin-bottom:16px">Gallery</p>
-    <div class="mockup-container laptop-mockup">
-      <div class="laptop-shell">
-        <div class="laptop-screen">
-          <div class="laptop-bar">
-            <span class="laptop-dot"></span><span class="laptop-dot"></span><span class="laptop-dot"></span>
-            <div class="laptop-urlbar"></div>
-          </div>
-          <img id="main-img" src="images/lipstick-1.webp" alt="Design preview" class="mockup-img" />
-        </div>
-        <div class="laptop-base"><div class="laptop-notch-base"></div></div>
+<!-- ══ 01 — HERO ══ -->
+<section id="hero">
+  <div class="hero-inner reveal">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Case Study · UI/UX Design · Figma</div>
+      <h1 class="hero-title">
+        Luxe<br>
+        <span class="accent-line">Lips</span>
+      </h1>
+      <p class="hero-desc">
+        A premium lipstick e-commerce experience — from shade discovery to checkout to
+        post-purchase support — designed to feel as considered and confident as the
+        product itself.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">UI/UX Design</span>
+        <span class="tag">E-Commerce</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Responsive Web</span>
+        <span class="tag">Loyalty Program</span>
+        <span class="tag">Design System</span>
       </div>
     </div>
-    <div class="slide-controls">
-      <button class="slide-btn" onclick="prevSlide()">&#8592;</button>
-      <div class="slide-dots">
-        <span class="slide-dot active" onclick="goSlide(0)"></span>
-        <span class="slide-dot" onclick="goSlide(1)"></span>
-        <span class="slide-dot" onclick="goSlide(2)"></span>
-      </div>
-      <button class="slide-btn" onclick="nextSlide()">&#8594;</button>
+
+    <div class="hero-preview">
+      <img src="images/landing-hero-crop.webp" alt="Luxe Lips landing page hero preview">
     </div>
   </div>
+</section>
 
-  <div class="detail-sections fade-up">
-    <div class="detail-main">
+<div class="divider"></div>
 
-      <div class="detail-block">
-        <p class="detail-block-title">Overview</p>
-        <p>The Lipstick E-Commerce project focused on creating an elegant e-commerce UI design for a lipstick brand. The primary goal was to showcase the premium quality of the product and provide an intuitive shopping experience — enhancing engagement and conversions.</p>
-        <ul class="feature-list">
-          <li><strong>Project Title:</strong> Lipstick E-Commerce</li>
-          <li><strong>The Challenge:</strong> Many cosmetic brands lack a digital storefront that truly showcases the premium quality of their products — resulting in lower engagement and conversions due to generic layouts. A platform was needed that could convey the beauty and emotion of a beauty brand.</li>
-          <li><strong>My Role:</strong> UI/UX Designer</li>
-          <li><strong>Project Duration:</strong> Approximately 1–2 months</li>
-          <li><strong>Tools Used:</strong> Figma</li>
-        </ul>
-      </div>
-
-      <div class="detail-block">
-        <p class="detail-block-title">Research & Discovery</p>
-        <p>To build an e-commerce platform that truly conveys luxury and femininity, understanding the target market and their beauty product shopping preferences was essential.</p>
-        <ul class="feature-list">
-          <li><strong>User Research:</strong> Conducted market research and target audience analysis to understand lipstick consumer preferences, their online shopping habits, and their expectations from a luxury beauty brand.</li>
-          <li><strong>User Personas:</strong> Developed personas representing different types of lipstick consumers — such as "Fashion-Conscious Millennial" and "Luxury Brand Enthusiast" — to guide the design and ensure their needs were met.</li>
-          <li><strong>Competitive Analysis:</strong> Reviewed competitor websites in the beauty and cosmetics industry to identify best practices, opportunities for differentiation, and visual trends that fit a luxury brand.</li>
-        </ul>
-      </div>
-
-      <div class="detail-block">
-        <p class="detail-block-title">Ideation & Strategy</p>
-        <p>The strategy focused on creating a seamless customer journey — from product discovery to purchase completion — prioritizing visual storytelling and easy navigation.</p>
-        <ul class="feature-list">
-          <li><strong>User Journey Maps:</strong> Mapped out the customer journey from the landing page to checkout — prioritizing product discovery, shade selection, and a friction-free add-to-cart experience.</li>
-          <li><strong>Information Architecture (IA):</strong> Outlined the website's information structure, including product categories, product detail pages, shopping cart, and checkout flow.</li>
-          <li><strong>Wireframes (Low-Fidelity):</strong> Created low-fidelity wireframes for key website pages to quickly visualize layout and information flow, enabling early feedback on layout and functionality.</li>
-        </ul>
-      </div>
-
-      <div class="detail-block">
-        <p class="detail-block-title">Design & Execution</p>
-        <p>The design was built to deliver a high-end experience, using rich imagery and a refined design system with complete visual design and an interactive prototype.</p>
-        <ul class="feature-list">
-          <li><strong>Design System:</strong> Established a luxury beauty aesthetic with deep reds, nudes, and soft neutrals, and elegant serif typography. Used rich imagery and bold product photography. Built a comprehensive design system with components for buttons, cards, and navigation to ensure consistency.</li>
-          <li><strong>High-Fidelity Designs:</strong> Designed all key screens in Figma with the full brand system applied — ensuring consistent spacing, typography scale, and component library.</li>
-          <li><strong>Prototypes:</strong> Built an interactive Figma prototype of the full shopping flow for presentation and usability review — allowing stakeholders to experience the website flow before development.</li>
-        </ul>
-      </div>
-
-      <div class="detail-block">
-        <p class="detail-block-title">Testing & Iteration</p>
-        <p>Testing the prototype was essential to ensure the shopping experience was smooth and met user expectations — and to identify any usability issues.</p>
-        <ul class="feature-list">
-          <li><strong>Usability Testing:</strong> Conducted usability testing with target users to identify any issues with navigation, product discovery, the checkout process, and the overall user experience.</li>
-          <li><strong>Feedback & Changes:</strong> Based on feedback from usability testing, design changes were made to improve usability, visual appeal, and the overall user experience — resulting in a more refined and effective e-commerce platform.</li>
-        </ul>
-      </div>
-
-      <div class="detail-block">
-        <p class="detail-block-title">Results & Reflection</p>
-        <p>This project resulted in an e-commerce platform that enhances visual storytelling and provides a seamless purchasing experience — increasing engagement and conversions for the lipstick brand.</p>
-        <ul class="feature-list">
-          <li><strong>Impact / Metrics:</strong> Designed a high-end e-commerce experience centered on visual storytelling to elevate the brand and guide customers through a seamless browsing and purchasing experience — expected to increase sales and brand loyalty.</li>
-          <li><strong>Key Takeaways:</strong> The project emphasized the importance of creating an immersive and visually rich experience in e-commerce for luxury beauty brands, and its impact on driving customer engagement and conversion.</li>
-          <li><strong>Next Steps:</strong> Potential addition of features such as virtual try-on, personalized recommendations, or social media integration for broader reach and customer engagement.</li>
-        </ul>
-      </div>
-
+<!-- ══ 02 — PROJECT OVERVIEW ══ -->
+<div class="section reveal">
+  <div class="section-label">02 — Project Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <div class="info-grid">
+    <div class="info-block">
+      <span class="info-label-sm">Role</span>
+      <span class="info-value">UI/UX Designer</span>
     </div>
-    <div class="detail-sidebar">
-      <div class="sidebar-block">
-        <p class="sidebar-block-title">Project Info</p>
-        <div class="sidebar-item"><span class="sidebar-item-label">Type</span><span class="sidebar-item-value">E-Commerce Web</span></div>
-        <div class="sidebar-item"><span class="sidebar-item-label">Role</span><span class="sidebar-item-value">UI/UX Designer</span></div>
-        <div class="sidebar-item"><span class="sidebar-item-label">Tool</span><span class="sidebar-item-value">Figma</span></div>
-        <div class="sidebar-item"><span class="sidebar-item-label">Year</span><span class="sidebar-item-value">2025</span></div>
-      </div>
-      <div class="sidebar-block">
-        <p class="sidebar-block-title">Design Tags</p>
-        <div class="tags" style="gap:6px">
-          <span class="tag">Figma</span><span class="tag">Beauty</span><span class="tag">E-Commerce</span><span class="tag">Luxury UI</span><span class="tag">Branding</span>
-        </div>
-      </div>
+    <div class="info-block">
+      <span class="info-label-sm">Platform</span>
+      <span class="info-value">Responsive Web</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Tools</span>
+      <span class="info-value">Figma</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Context</span>
+      <span class="info-value">Personal / Concept Project</span>
+    </div>
+    <div class="info-block">
+      <span class="info-label-sm">Duration</span>
+      <span class="info-value">5–7 weeks · 2024–2025</span>
     </div>
   </div>
-
+  <div style="margin-top:40px;">
+    <div class="info-label-sm" style="margin-bottom:16px;">My Responsibilities</div>
+    <div class="resp-grid">
+      <div class="resp-pill">User Research</div>
+      <div class="resp-pill">User Flow</div>
+      <div class="resp-pill">Wireframing</div>
+      <div class="resp-pill">UI Design</div>
+      <div class="resp-pill">Prototyping</div>
+      <div class="resp-pill">Design System</div>
+      <div class="resp-pill">Usability Testing</div>
+      <div class="resp-pill">High-Fidelity Design</div>
+    </div>
+  </div>
 </div>
-<footer>© 2026 Kent John C. Domalaon. All rights reserved.</footer>
-<script>
-  const saved = localStorage.getItem('theme') || 'light';
-  document.documentElement.setAttribute('data-theme', saved);
-  updateThemeBtn(saved);
-  function toggleTheme() {
-    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
-    updateThemeBtn(next);
-  }
-  function updateThemeBtn(theme) {
-    document.querySelector('.theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
-    document.querySelector('.theme-label').textContent = theme === 'dark' ? 'Light' : 'Dark';
-  }
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-</script>
 
-<style>
-.mockup-container { display:flex; justify-content:center; margin: 24px 0 16px; }
-.laptop-shell { display:inline-block; background:#1a1a1a; border-radius:14px 14px 0 0; padding:10px 10px 0; box-shadow:0 20px 60px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.1); max-width:700px; width:100%; }
-.laptop-screen { background:#111; border-radius:6px 6px 0 0; overflow:hidden; }
-.laptop-bar { background:#2a2a2a; display:flex; align-items:center; gap:6px; padding:7px 10px; }
-.laptop-dot { width:10px; height:10px; border-radius:50%; display:inline-block; }
-.laptop-dot:nth-child(1){background:#ff5f57;} .laptop-dot:nth-child(2){background:#febc2e;} .laptop-dot:nth-child(3){background:#28c840;}
-.laptop-urlbar { flex:1; height:18px; background:#3a3a3a; border-radius:4px; margin-left:6px; }
-.laptop-base { background:#2a2a2a; height:18px; border-radius:0 0 6px 6px; display:flex; justify-content:center; }
-.laptop-notch-base { width:80px; height:10px; background:#1a1a1a; border-radius:0 0 6px 6px; }
-.laptop-shell .mockup-img { width:100%; max-height:460px; object-fit:cover; object-position:top center; display:block; background:#111; transition:opacity 0.4s; }
-.phone-shell { background:#1a1a1a; border-radius:40px; padding:14px; box-shadow:0 20px 60px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1); width:260px; }
-.phone-notch { width:64px; height:22px; background:#000; border-radius:0 0 14px 14px; margin:0 auto 8px; }
-.phone-screen { background:#000; border-radius:22px; overflow:hidden; }
-.phone-home-btn { width:44px; height:5px; background:#333; border-radius:3px; margin:10px auto 0; }
-.phone-shell .mockup-img { width:100%; max-height:500px; object-fit:cover; object-position:top center; display:block; background:#000; transition:opacity 0.4s; }
-.slide-controls { display:flex; align-items:center; justify-content:center; gap:12px; margin-top:16px; }
-.slide-btn { background:var(--card-bg); border:1px solid var(--border); color:var(--text); width:34px; height:34px; border-radius:50%; cursor:pointer; font-size:14px; display:flex; align-items:center; justify-content:center; transition:background 0.2s; }
-.slide-btn:hover { background:var(--border); }
-.slide-dots { display:flex; gap:8px; }
-.slide-dot { width:8px; height:8px; border-radius:50%; background:var(--border); cursor:pointer; transition:background 0.2s, transform 0.2s; }
-.slide-dot.active { background:var(--text); transform:scale(1.3); }
-.mockup-img.fading { opacity:0; }
-</style>
-<script>
-const _slides = ["images/lipstick-1.webp","images/lipstick-2.webp","images/lipstick-3.webp","images/lipstick-4.webp"];
-let _cur = 0, _timer = null;
-function _updateSlide() {
-  const img = document.getElementById('main-img');
-  img.classList.add('fading');
-  setTimeout(() => { img.src = _slides[_cur]; img.classList.remove('fading'); }, 350);
-  document.querySelectorAll('.slide-dot').forEach((d,i) => d.classList.toggle('active', i===_cur));
-}
-function nextSlide() { _cur = (_cur+1)%_slides.length; _updateSlide(); resetTimer(); }
-function prevSlide() { _cur = (_cur-1+_slides.length)%_slides.length; _updateSlide(); resetTimer(); }
-function goSlide(i) { _cur=i; _updateSlide(); resetTimer(); }
-function resetTimer() { clearInterval(_timer); _timer = setInterval(nextSlide, 5000); }
-resetTimer();
-</script>
+<div class="divider"></div>
 
+<!-- ══ 03 — THE PROBLEM ══ -->
+<div class="section reveal">
+  <div class="section-label">03 — The Problem</div>
+  <h2 class="section-title">What Was<br>Broken</h2>
+  <p class="section-body">
+    Buying lipstick online is a trust problem disguised as a shopping problem — shade
+    photos rarely match reality, return policies feel like an afterthought, and once an
+    order ships, customers are left guessing.
+    <strong>There was no single beauty storefront that made shade selection, checkout, and post-purchase support all feel equally considered.</strong>
+  </p>
+
+  <div style="margin-top:40px;background:var(--card-bg);border:1px solid rgba(178,58,93,.2);border-radius:16px;padding:32px;backdrop-filter:blur(8px);">
+    <div class="info-label-sm" style="margin-bottom:12px;">Problem Statement</div>
+    <p style="font-size:1.05rem;font-weight:600;color:var(--ink);line-height:1.6;font-style:italic;">
+      "How might we design a lipstick storefront that helps customers choose the right shade with confidence, checkout without friction, and feel supported long after the order ships?"
+    </p>
+  </div>
+
+  <div class="card-grid-3" style="margin-top:32px;">
+    <div class="card">
+      <div class="card-num">01</div>
+      <div class="card-title">Shade Uncertainty</div>
+      <div class="card-desc">Product photos alone don't communicate how a shade will actually look, leading to hesitation or costly returns.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <div class="card-title">Generic Checkout</div>
+      <div class="card-desc">Most beauty checkouts feel identical to any other retailer — no reinforcement of the premium experience the product promises.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <div class="card-title">Opaque Order Status</div>
+      <div class="card-desc">Once an order is placed, customers have little visibility into processing, shipping, or delivery until it simply arrives.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <div class="card-title">Confusing Returns</div>
+      <div class="card-desc">Return and refund policies are often buried in FAQ pages, creating anxiety around what should be a simple, low-risk purchase.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">05</div>
+      <div class="card-title">Underused Loyalty</div>
+      <div class="card-desc">Rewards programs exist but feel disconnected from the shopping experience, so points and perks go unnoticed and unused.</div>
+    </div>
+    <div class="card">
+      <div class="card-num">06</div>
+      <div class="card-title">Reviews Lack Trust Signals</div>
+      <div class="card-desc">Reviews rarely show skin tone context or verified-purchase status, making it hard to judge if a review actually applies to you.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — THE GOAL ══ -->
+<div class="section reveal">
+  <div class="section-label">04 — The Goal</div>
+  <h2 class="section-title">What We<br>Set Out to Build</h2>
+  <p class="section-body">Six design goals shaping a storefront that earns trust at every step, from shade to doorstep.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">💄</div>
+      <div class="goal-text">
+        <h4>Confident Shade Selection</h4>
+        <p>A dedicated shade comparison guide and swatch-first product pages so customers choose the right shade the first time.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🛍️</div>
+      <div class="goal-text">
+        <h4>Premium, Frictionless Checkout</h4>
+        <p>A streamlined cart-to-confirmation flow that reflects the quality of the product, with trust badges at every step.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📦</div>
+      <div class="goal-text">
+        <h4>Transparent Order Tracking</h4>
+        <p>Clear order status states — processing, shipped, delivered, returned — visible from a single dashboard.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">↩️</div>
+      <div class="goal-text">
+        <h4>Effortless Returns</h4>
+        <p>A guided, low-anxiety returns flow with printable labels and clear instructions, removing guesswork from refunds.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🎁</div>
+      <div class="goal-text">
+        <h4>Rewards Woven Into Shopping</h4>
+        <p>A Luxe Rewards program with a visible points balance, redeemable perks, and a clear VIP journey — not a hidden afterthought.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">✨</div>
+      <div class="goal-text">
+        <h4>Editorial, Premium Identity</h4>
+        <p>A wine-and-blush visual language with real photography that feels editorial rather than like a generic drugstore storefront.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TARGET USERS ══ -->
+<div class="section reveal">
+  <div class="section-label">05 — Target Users</div>
+  <h2 class="section-title">Who We<br>Designed For</h2>
+  <p class="section-body">Three shopper types — each interacting with the storefront differently, from first purchase to repeat loyalty.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="persona-card">
+      <div class="persona-role-badge">First-Time Buyer</div>
+      <div class="persona-name">Sofia Reyes</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Young professional, mid-20s. Hesitant to buy lipstick online without trying it first — needs reassurance on shade accuracy.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Unsure how a shade will look on her skin tone</li>
+        <li>Worried about the hassle of returning a bad match</li>
+        <li>Wants to see real customer photos, not just product shots</li>
+        <li>Hesitant to commit without a clear return policy</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Repeat Customer</div>
+      <div class="persona-name">Camille Torres</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Beauty enthusiast, early 30s. Orders regularly and wants her loyalty recognized with visible, redeemable rewards.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Never sure how many points she's accumulated</li>
+        <li>Rewards feel disconnected from actual checkout</li>
+        <li>Wants faster reordering of past favorites</li>
+        <li>Values being recognized as a VIP customer</li>
+      </ul>
+    </div>
+    <div class="persona-card">
+      <div class="persona-role-badge">Gift Shopper</div>
+      <div class="persona-name">Diego Fernandez</div>
+      <div class="persona-desc" style="font-size:.85rem;line-height:1.65;color:var(--ink-light);margin-bottom:20px;">Buying for a partner, late 20s. Not familiar with shades or lipstick terminology, needs simple guidance.</div>
+      <div class="pain-label">Pain Points</div>
+      <ul class="pain-list">
+        <li>Doesn't know how to compare or choose a shade</li>
+        <li>Wants a simple, guided path to a confident gift</li>
+        <li>Needs fast, trackable shipping for a deadline</li>
+        <li>Wants an easy return path if the shade is wrong</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESEARCH ══ -->
+<div class="section reveal">
+  <div class="section-label">06 — User Research</div>
+  <h2 class="section-title">How We<br>Found the Gaps</h2>
+  <p class="section-body">Research focused on the full purchase lifecycle — not just the moment of buying, but everything before and after it.</p>
+  <div class="card-grid-2" style="margin-top:56px;">
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Purchase Journey Mapping</div>
+      <div class="card-desc" style="margin-top:12px;">Mapped the full journey from browsing to post-delivery support to find where shoppers hesitated or abandoned carts.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Competitor Analysis</div>
+      <div class="card-desc" style="margin-top:12px;">Reviewed leading beauty e-commerce sites to understand how top brands handle shade guidance, loyalty, and returns.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">User Persona Research</div>
+      <div class="card-desc" style="margin-top:12px;">Defined three shopper types — First-Time Buyer, Repeat Customer, and Gift Shopper — each needing a different level of guidance.</div>
+    </div>
+    <div class="card" style="margin:0;">
+      <div class="card-num" style="font-size:1.4rem;">Key Insight</div>
+      <div class="card-desc" style="margin-top:12px;"><strong style="color:var(--ink);">Confidence, not just aesthetics, drove conversion.</strong> Shoppers needed clear shade guidance and an easy way out before they'd commit to buying in the first place.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 07 — USER PERSONA ══ -->
+<div class="section reveal">
+  <div class="section-label">07 — User Persona</div>
+  <h2 class="section-title">Primary<br>Personas</h2>
+  <p class="section-body">Three shopper archetypes — each shaping a different part of the storefront experience.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:56px;">
+    <div style="background:var(--card-bg);border:1px solid rgba(178,58,93,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">First-Time Buyer</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Sofia Reyes</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 26 · Graphic Designer · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Choose a shade she'll actually be happy with</li>
+        <li>Understand the return policy before buying</li>
+        <li>See how the shade looks on real customers</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Product photos vary wildly in lighting and tone</li>
+        <li>Return policy is hard to find before checkout</li>
+        <li>Reviews don't show enough visual context</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(178,58,93,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Repeat Customer</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Camille Torres</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 32 · Brand Consultant · High tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Track and redeem Luxe Rewards points easily</li>
+        <li>Reorder favorite shades quickly</li>
+        <li>Feel recognized as a loyal, VIP customer</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Points balance is buried and rarely visible</li>
+        <li>No fast-reorder option from order history</li>
+        <li>VIP perks aren't clearly communicated</li>
+      </ul>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid rgba(178,58,93,.2);border-radius:16px;padding:28px;backdrop-filter:blur(8px);">
+      <div style="font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;">Gift Shopper</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--ink);margin-bottom:4px;">Diego Fernandez</div>
+      <div style="font-size:.8rem;color:var(--ink-light);margin-bottom:20px;">Age 29 · Software Engineer · Moderate tech literacy</div>
+      <div class="pain-label">Goals</div>
+      <ul class="pain-list" style="margin-bottom:16px;">
+        <li>Get simple, jargon-free shade guidance</li>
+        <li>Ship the gift on time with clear tracking</li>
+        <li>Have an easy fallback if the shade is wrong</li>
+      </ul>
+      <div class="pain-label">Frustrations</div>
+      <ul class="pain-list">
+        <li>Shade names mean nothing to him</li>
+        <li>Unsure which shipping option is reliable</li>
+        <li>Anxious about handling a return on someone else's behalf</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 08 — USER FLOW ══ -->
+<div class="section reveal">
+  <div class="section-label">08 — User Flow</div>
+  <h2 class="section-title">The Purchase<br>Journey</h2>
+  <p class="section-body">The core flow a customer follows from discovering a product to receiving support after delivery.</p>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-dot">01</div>
+      <div class="flow-content">
+        <h4>Browse the Catalog</h4>
+        <p>Customer filters the product catalog by collection, finish, or best sellers.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">02</div>
+      <div class="flow-content">
+        <h4>Compare Shades</h4>
+        <p>Opens the Shade Comparison Guide to see swatches side-by-side before committing to one.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">03</div>
+      <div class="flow-content">
+        <h4>Review the Product</h4>
+        <p>Reads verified buyer reviews and checks the product detail page for ingredients and application tips.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">04</div>
+      <div class="flow-content">
+        <h4>Checkout & Pay</h4>
+        <p>Adds to cart, reviews the order, and completes payment through a streamlined checkout flow.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">05</div>
+      <div class="flow-content">
+        <h4>Track the Order</h4>
+        <p>Monitors order status from processing to delivery through the dashboard.</p>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-dot">06</div>
+      <div class="flow-content">
+        <h4>Return or Reward</h4>
+        <p>If needed, starts a guided return — or redeems Luxe Rewards points on the next purchase.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 09 — INFORMATION ARCHITECTURE ══ -->
+<div class="section reveal">
+  <div class="section-label">09 — Information Architecture</div>
+  <h2 class="section-title">Structuring<br>the Storefront</h2>
+  <p class="section-body">Core sections of the platform, organized around the discover → buy → support loop.</p>
+  <div class="card-grid-3" style="margin-top:56px;">
+    <div class="ia-card">
+      <div class="ia-label">Shop</div>
+      <ul class="ia-list">
+        <li>Product catalog</li>
+        <li>Product detail</li>
+        <li>Shade comparison guide</li>
+        <li>New arrivals & best sellers</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Cart & Checkout</div>
+      <ul class="ia-list">
+        <li>Shopping cart</li>
+        <li>Order review</li>
+        <li>Payment selection</li>
+        <li>Order confirmation</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Orders</div>
+      <ul class="ia-list">
+        <li>Order history</li>
+        <li>Order tracking</li>
+        <li>Order details by status</li>
+        <li>Invoices</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Returns & Support</div>
+      <ul class="ia-list">
+        <li>Start a return</li>
+        <li>Return label & instructions</li>
+        <li>Returns & refunds policy</li>
+        <li>Help center</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Luxe Rewards</div>
+      <ul class="ia-list">
+        <li>Points balance & redemption</li>
+        <li>VIP journey</li>
+        <li>Refer a friend</li>
+      </ul>
+    </div>
+    <div class="ia-card">
+      <div class="ia-label">Account & Community</div>
+      <ul class="ia-list">
+        <li>Profile & account settings</li>
+        <li>Wishlist</li>
+        <li>Customer reviews</li>
+        <li>Community gallery</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 10 — WIREFRAMES ══ -->
+<div class="section reveal">
+  <div class="section-label">10 — Wireframes</div>
+  <h2 class="section-title">Early<br>Structure</h2>
+  <p class="section-body">Low-fidelity wireframes helped validate how much shade guidance a product page could hold before checkout without slowing it down.</p>
+  <div class="wf-panel">
+    <div class="wf-label">Product Page — Wireframe Priorities</div>
+    <div class="wf-title">From Photo-Only to Guided Shade Selection</div>
+    <p class="wf-desc">Early drafts relied on a single hero photo per shade. Wireframing introduced a dedicated shade swatch row, a link to the full comparison guide, and trust badges (100% Authentic, 7-Day Return) placed directly beside the Add to Cart button — addressing hesitation at the exact moment it happens.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 11 — DESIGN DIRECTION ══ -->
+<div class="section reveal">
+  <div class="section-label">11 — Design Direction</div>
+  <h2 class="section-title">Visual<br>Direction</h2>
+  <p class="section-body">An editorial, premium visual language that reflects the confidence and craft of the product itself.</p>
+  <div class="card-grid-2">
+    <div class="goal-card">
+      <div class="goal-icon">🍷</div>
+      <div class="goal-text">
+        <h4>Wine + Blush Palette</h4>
+        <p>A deep wine primary paired with soft blush accents — luxurious and warm without tipping into generic "girly" cliché.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📸</div>
+      <div class="goal-text">
+        <h4>Editorial Photography</h4>
+        <p>Real, high-fashion-style photography throughout — hero banners, product shots, and lifestyle imagery all shot with intention.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🔖</div>
+      <div class="goal-text">
+        <h4>Trust Badges, Always Visible</h4>
+        <p>100% Authentic, 7-Day Return, and Free Shipping badges appear consistently near every purchase decision point.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🎨</div>
+      <div class="goal-text">
+        <h4>Swatch-First Product Cards</h4>
+        <p>Every product card leads with accurate color swatches, not just a single product photo, to reduce shade uncertainty early.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🏆</div>
+      <div class="goal-text">
+        <h4>Visible Loyalty Status</h4>
+        <p>Points balance and VIP tier are surfaced persistently across the account area, not hidden behind a separate rewards page.</p>
+      </div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📱</div>
+      <div class="goal-text">
+        <h4>Consistent Across Breakpoints</h4>
+        <p>The same editorial confidence carries from desktop browsing down to mobile checkout, with no compromise in visual quality.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 12 — DESIGN SYSTEM ══ -->
+<div class="section reveal">
+  <div class="section-label">12 — Design System</div>
+  <h2 class="section-title">Design<br>System</h2>
+  <p class="section-body">The visual foundation keeping shopping, checkout, and support consistent across the storefront.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;">
+
+    <div class="ds-card">
+      <div class="ds-label">Typography · Inter</div>
+      <div class="type-showcase">
+        <div class="type-row"><span class="type-size-label">H1 · 48px Bold</span><span style="font-size:1.6rem;font-weight:900;letter-spacing:-.03em;color:var(--ink);">LUXE LIPS</span></div>
+        <div class="type-row"><span class="type-size-label">H2 · 32px Bold</span><span style="font-size:1.25rem;font-weight:800;color:var(--ink);">Rose Charm</span></div>
+        <div class="type-row"><span class="type-size-label">H3 · 24px SemiBold</span><span style="font-size:1rem;font-weight:700;color:var(--ink);">Matte Liquid Lipstick</span></div>
+        <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;font-weight:400;color:var(--ink-light);">Elevate your look with a velveteen matte finish and up to 12H long-lasting wear.</span></div>
+        <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.75rem;font-weight:400;color:var(--ink-light);">4.8 (512 Reviews)</span></div>
+        <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;color:var(--ink);">Add to Cart</span></div>
+      </div>
+    </div>
+
+    <div class="ds-card">
+      <div class="ds-label">Color System</div>
+      <div class="color-swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#7A1B3A;"></div><div class="swatch-name">Wine</div><div class="swatch-hex">#7A1B3A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#B23A5D;"></div><div class="swatch-name">Rose</div><div class="swatch-hex">#B23A5D</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#D97D97;"></div><div class="swatch-name">Blush</div><div class="swatch-hex">#D97D97</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#D4A24C;"></div><div class="swatch-name">Gold Accent</div><div class="swatch-hex">#D4A24C</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F5F0E8;border:1px solid #e0e0e0;"></div><div class="swatch-name">Sand</div><div class="swatch-hex">#F5F0E8</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0;"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#3F9D7A;"></div><div class="swatch-name">Success</div><div class="swatch-hex">#3F9D7A</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C6432A;"></div><div class="swatch-name">Alert</div><div class="swatch-hex">#C6432A</div></div>
+      </div>
+    </div>
+
+    <div class="ds-card" style="grid-column:span 2;">
+      <div class="ds-label">UI Components</div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:20px;">
+        <div style="padding:12px 28px;background:var(--blue);color:#fff;border-radius:8px;font-size:.85rem;font-weight:700;">Add to Cart</div>
+        <div style="padding:12px 28px;background:transparent;border:2px solid var(--blue);color:var(--blue);border-radius:8px;font-size:.85rem;font-weight:700;">Buy It Now</div>
+        <div style="padding:12px 28px;background:var(--navy);color:#fff;border-radius:8px;font-size:.85rem;font-weight:700;">Track Order</div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="badge-chip">✓ 100% Authentic</div>
+        <div class="badge-chip">↺ 7-Day Return</div>
+      </div>
+      <div style="display:flex;gap:14px;align-items:center;">
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid #e6d5da;border-radius:8px;font-size:.85rem;color:var(--ink-light);">Search products…</div>
+        <div style="flex:1;max-width:340px;padding:12px 16px;background:#fff;border:1.5px solid var(--blue);border-radius:8px;font-size:.85rem;color:var(--ink);">Promo code (focused)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 13 — KEY SCREENS / FINAL DESIGNS ══ -->
+<div class="section reveal">
+  <div class="section-label">13 — High-Fidelity Designs</div>
+  <h2 class="section-title">The Final<br>Designs</h2>
+  <p class="section-body">Key screens across the Luxe Lips storefront — each solving a specific gap identified during research.</p>
+
+  <div class="screens-showcase">
+
+    <!-- Landing + Sign In -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Storefront Entry · Desktop Web</div>
+        <h3 class="screen-block-title">Landing Page & Sign In</h3>
+        <p class="screen-block-desc">The landing page opens with editorial photography and a clear promo bar, while sign-in reinforces the premium feel with a full-bleed product photograph rather than a plain form.</p>
+        <ul class="screen-feature-list">
+          <li>Free shipping and authenticity guarantee visible immediately</li>
+          <li>Editorial hero photography over generic banner graphics</li>
+          <li>Premium sign-in screen framed around the physical product</li>
+        </ul>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/landing-page.webp" alt="Luxe Lips landing page" loading="lazy">
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/sign-in.webp" alt="Luxe Lips premium sign in screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Catalog + Product Detail -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Shop · Screen 03–04</div>
+        <h3 class="screen-block-title">Product Catalog & Detail</h3>
+        <p class="screen-block-desc">The catalog leads with swatch-first cards, while the product page pairs pricing and shade options with trust badges directly beside the Add to Cart button.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/product-catalog.webp" alt="Luxe Lips product catalog" loading="lazy">
+        <img class="screen-img" src="images/product-detail.webp" alt="Luxe Lips product detail page" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Shade Comparison -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Shop · Screen 05</div>
+        <h3 class="screen-block-title">Shade Comparison Guide</h3>
+        <p class="screen-block-desc">A dedicated tool for comparing shades side-by-side — directly addressing the single biggest source of pre-purchase hesitation found in research.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/shade-comparison.webp" alt="Shade comparison guide screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Cart + Checkout + Payment -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Cart & Checkout · Screen 06–08</div>
+        <h3 class="screen-block-title">Cart, Checkout & Payment</h3>
+        <p class="screen-block-desc">A streamlined three-step path from cart to payment, with trust badges and clear pricing carried through every step so nothing feels like a surprise at the final screen.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/shopping-cart.webp" alt="Shopping cart screen" loading="lazy">
+        <img class="screen-img" src="images/checkout-flow.webp" alt="Checkout flow screen" loading="lazy">
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/payment-selection.webp" alt="Payment method selection screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Order tracking -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Orders · Screen 09–12</div>
+        <h3 class="screen-block-title">Confirmation, Dashboard & Order Tracking</h3>
+        <p class="screen-block-desc">Confirmation reassures immediately after checkout, while the dashboard and order history give ongoing visibility that replaces the old "place an order and wait" experience.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/order-confirmation.webp" alt="Order confirmation success screen" loading="lazy">
+        <img class="screen-img" src="images/user-dashboard.webp" alt="User dashboard screen" loading="lazy">
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/order-history.webp" alt="Order history screen" loading="lazy">
+        <img class="screen-img" src="images/track-order.webp" alt="Track your order screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Returns -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Returns & Support · Screen 13</div>
+        <h3 class="screen-block-title">Start a Return</h3>
+        <p class="screen-block-desc">A guided, low-anxiety returns flow — replacing buried FAQ policies with a step-by-step path that tells the customer exactly what happens next.</p>
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/start-return.webp" alt="Start a return screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Luxe Rewards -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Luxe Rewards · Screen 14–15</div>
+        <h3 class="screen-block-title">Loyalty Program & VIP Journey</h3>
+        <p class="screen-block-desc">A points balance and tiered VIP journey made visible and central, giving repeat customers a reason to see their loyalty as something tangible rather than invisible.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/luxe-rewards.webp" alt="Luxe Rewards loyalty program screen" loading="lazy">
+        <img class="screen-img" src="images/vip-journey.webp" alt="Your VIP journey screen" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Reviews + Community -->
+    <div class="screen-block">
+      <div class="screen-block-header">
+        <div class="screen-block-label">Community · Screen 16–18</div>
+        <h3 class="screen-block-title">Customer Reviews, Community Gallery & Help Center</h3>
+        <p class="screen-block-desc">Verified buyer reviews and a real-customer photo gallery build trust beyond product photography alone, backed by a help center for anything the storefront itself can't answer.</p>
+      </div>
+      <div class="screen-two-col">
+        <img class="screen-img" src="images/customer-reviews.webp" alt="Customer reviews screen" loading="lazy">
+        <img class="screen-img" src="images/community-gallery.webp" alt="Luxe in Real Life community gallery screen" loading="lazy">
+      </div>
+      <div class="screen-single">
+        <img class="screen-img" src="images/help-center.webp" alt="Help center screen" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 14 — USABILITY TESTING ══ -->
+<div class="section reveal">
+  <div class="section-label">14 — Usability Testing</div>
+  <h2 class="section-title">Testing With<br>Real Shoppers</h2>
+  <p class="section-body">Walkthroughs on the product, checkout, and returns flows surfaced hesitation points before the designs were finalized.</p>
+  <div class="usability-grid">
+    <div class="usability-card">
+      <h4>Issues Found</h4>
+      <ul>
+        <li>Shade swatches on the catalog felt too small to trust</li>
+        <li>Return policy wasn't visible until deep in the FAQ</li>
+        <li>Order status labels were unclear ("Processing" vs "Confirmed")</li>
+        <li>Rewards points balance was hard to find</li>
+        <li>Checkout didn't show a running order total until the final step</li>
+      </ul>
+    </div>
+    <div class="usability-card" style="grid-column:span 2;">
+      <h4>Improvements Made</h4>
+      <ul style="display:grid;grid-template-columns:1fr 1fr;gap:7px 32px;">
+        <li>Enlarged shade swatches and linked directly to the comparison guide</li>
+        <li>Added a 7-Day Return trust badge beside every Add to Cart button</li>
+        <li>Standardized order status labels across dashboard and history</li>
+        <li>Surfaced points balance persistently in the account header</li>
+        <li>Added a running order summary visible at every checkout step</li>
+        <li>Added printable return labels directly inside the return flow</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 15 — BEFORE & AFTER ══ -->
+<div class="section reveal">
+  <div class="section-label">15 — Before & After</div>
+  <h2 class="section-title">Before &<br>After</h2>
+  <div class="decisions-list">
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Product pages showed a single hero photo per shade, leaving customers to guess how the color would actually look.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Added a shade swatch row on every product card and a dedicated Shade Comparison Guide accessible in one click.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Return policy details were buried several clicks deep inside a general FAQ page.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Surfaced a 7-Day Return badge directly on product pages and built a guided, step-by-step return flow with printable labels.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Order status used inconsistent labels across the dashboard, history, and email confirmations.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Standardized four clear states — Processing, Shipped, Delivered, Returned — used consistently everywhere order status appears.</div>
+      </div>
+    </div>
+    <div class="decision-row">
+      <div class="decision-cell">
+        <div class="decision-cell-label before">Before</div>
+        <div class="decision-cell-text">Luxe Rewards existed as a separate page customers had to remember to visit, disconnected from regular shopping.</div>
+      </div>
+      <div class="decision-cell">
+        <div class="decision-cell-label after">After</div>
+        <div class="decision-cell-text">Made the points balance and VIP tier persistently visible in the account area, with a clear path to redeem points at checkout.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 16 — KEY TAKEAWAYS ══ -->
+<div class="section reveal">
+  <div class="section-label">16 — Key Takeaways</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+  <div class="takeaways-list">
+    <div class="takeaway">
+      <div class="takeaway-num">01</div>
+      <div class="takeaway-content">
+        <h4>Trust is built before checkout, not during it.</h4>
+        <p>Shade guidance and visible return policies did more to move customers toward "Add to Cart" than anything placed inside the checkout flow itself.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">02</div>
+      <div class="takeaway-content">
+        <h4>Consistency in status labels matters more than it seems.</h4>
+        <p>Small mismatches in order-status wording across screens created outsized confusion — standardizing four states fixed a surprising amount of support anxiety.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">03</div>
+      <div class="takeaway-content">
+        <h4>Loyalty programs need a permanent home.</h4>
+        <p>Moving the points balance into the persistent account header did more for engagement than any redesign of the rewards page itself.</p>
+      </div>
+    </div>
+    <div class="takeaway">
+      <div class="takeaway-num">04</div>
+      <div class="takeaway-content">
+        <h4>Editorial photography sells confidence, not just product.</h4>
+        <p>Real, considered photography throughout — not just on the hero — reinforced the premium positioning at every single touchpoint.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Next Project</div>
+    <h2 class="cta-title">See More Work</h2>
+    <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+    <a href="designs.html" class="btn-primary">Back to Designs →</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2024 Kent John C. Domalaon · UI/UX Designer & Frontend Developer</p>
+</footer>
+
+<script src="design-lipstick.js"></script>
 </body>
 </html>
