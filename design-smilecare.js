@@ -60,4 +60,80 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
+/* ══ SCROLLABLE MONITOR MOCKUPS v2 — drag only ══ */
+(function(){
+  document.querySelectorAll('.screen-viewport').forEach(function(vp){
+    var img = vp.querySelector('img');
+    var thumb = vp.querySelector('.mock-scrollbar-thumb');
+    var currentTop = 0;
+    var maxScroll = 0;
+    var isDragging = false;
+    var startY = 0;
+    var startTop = 0;
+
+    function calcMax(){
+      var naturalH = img.naturalHeight;
+      var naturalW = img.naturalWidth;
+      if(!naturalW) return;
+      var imgH = naturalH * (img.clientWidth / naturalW);
+      maxScroll = Math.max(0, imgH - vp.clientHeight);
+      updateThumb();
+    }
+
+    function updateThumb(){
+      if(!thumb) return;
+      var naturalH = img.naturalHeight;
+      var naturalW = img.naturalWidth;
+      if(!naturalW) return;
+      var imgH = naturalH * (img.clientWidth / naturalW);
+      var trackH = vp.clientHeight - 8;
+      var thumbH = Math.max(30, trackH * (vp.clientHeight / imgH));
+      var scrollRatio = maxScroll > 0 ? (-currentTop / maxScroll) : 0;
+      thumb.style.height = thumbH + 'px';
+      thumb.style.top = (4 + scrollRatio * (trackH - thumbH)) + 'px';
+    }
+
+    function setTop(v){
+      currentTop = Math.min(0, Math.max(-maxScroll, v));
+      img.style.top = currentTop + 'px';
+      updateThumb();
+    }
+
+    if(img.complete && img.naturalHeight) calcMax();
+    img.addEventListener('load', calcMax);
+    window.addEventListener('resize', function(){ calcMax(); });
+
+    /* mouse drag */
+    vp.addEventListener('mousedown', function(e){
+      isDragging = true;
+      startY = e.clientY;
+      startTop = currentTop;
+      vp.classList.add('dragging');
+      e.preventDefault();
+    });
+    window.addEventListener('mousemove', function(e){
+      if(!isDragging) return;
+      var dy = e.clientY - startY;
+      setTop(startTop + dy * 2.5);
+    });
+    window.addEventListener('mouseup', function(){
+      if(isDragging){ isDragging = false; vp.classList.remove('dragging'); }
+    });
+
+    /* touch drag */
+    vp.addEventListener('touchstart', function(e){
+      isDragging = true;
+      startY = e.touches[0].clientY;
+      startTop = currentTop;
+    }, {passive:true});
+    vp.addEventListener('touchmove', function(e){
+      if(!isDragging) return;
+      var dy = e.touches[0].clientY - startY;
+      setTop(startTop + dy * 2.5);
+      e.preventDefault();
+    }, {passive:false});
+    vp.addEventListener('touchend', function(){ isDragging = false; });
+  });
+})();
+
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));

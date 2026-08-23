@@ -206,6 +206,7 @@ footer{text-align:center;padding:32px;font-size:.75rem;color:var(--ink-light);po
 .rating-stars{color:var(--gold);font-size:.85rem;letter-spacing:1px}
 .badge-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(178,58,93,.08);border:1px solid rgba(178,58,93,.22);border-radius:20px;font-size:.72rem;font-weight:600;color:var(--navy)}
 
+
 @media (max-width:900px){
   nav{padding:16px 24px}
   .nav-links{display:none}
