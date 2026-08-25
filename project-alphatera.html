@@ -1,141 +1,304 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alphatera Construction Supply — Kent John C. Domalaon</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alphatera Construction Supply — Project Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project-alphatera.css">
 </head>
 <body>
+<canvas id="constellation-canvas"></canvas>
 
 <nav>
-  <a href="index.html" class="nav-logo">KG.</a>
+  <a href="designs.html" class="nav-logo">KG.</a>
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#about">About</a></li>
-    <li><a href="index.html#designs">Designs</a></li>
-    <li><a href="projects.html" class="active">Projects</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
   </ul>
-  <button class="theme-btn" onclick="toggleTheme()">
-    <span class="theme-icon">🌙</span>
-    <span class="theme-label">Dark</span>
-  </button>
+  <a href="projects.html" class="nav-back">← Back to Projects</a>
 </nav>
 
-<div class="container">
-
-  <div class="detail-hero fade-up">
-    <a href="projects.html" class="back-link">← Back to Projects</a>
-    <h1 class="detail-title">Alphatera Construction Supply</h1>
-    <div class="detail-meta">
-      <span class="tag">Angular</span>
-      <span class="tag">CoreUI</span>
-      <span class="tag">FastAPI</span>
-      <span class="tag">Web Platform</span>
-    </div>
-    <p class="detail-desc">A B2B web platform and admin dashboard for Alphatera Construction Supply. The platform provides an online presence and streamlined management for construction material supply — featuring a public-facing website alongside a CoreUI-powered admin panel for managing services, projects, and team info.</p>
-  </div>
-
-  <div class="gallery fade-up">
-    <p class="section-label" style="margin-bottom:16px">Gallery</p>
-    <div class="gallery-main">
-      <img id="main-img" src="images/alpha-1.png" alt="Alphatera Dashboard" />
-    </div>
-    <div class="gallery-thumbs">
-      <div class="gallery-thumb active" onclick="setImg('images/alpha-1.png',this)"><img src="images/alpha-1.png" /></div>
-      <div class="gallery-thumb" onclick="setImg('images/alpha-2.png',this)"><img src="images/alpha-2.png" /></div>
-      <div class="gallery-thumb" onclick="setImg('images/alpha-3.png',this)"><img src="images/alpha-3.png" /></div>
-      <div class="gallery-thumb" onclick="setImg('images/alpha-4.png',this)"><img src="images/alpha-4.png" /></div>
-    </div>
-  </div>
-
-  <div class="detail-sections fade-up">
-    <div class="detail-main">
-      <div class="detail-block">
-        <p class="detail-block-title">Overview</p>
-        <p>Alphatera Construction Supply needed a modern digital presence that could both market their services and help internal staff manage operations. I was part of the team that designed and developed the full platform — from the public website to the backend admin dashboard.</p>
-        <p>The public site features a "Building Smart, Supplying Fast" hero section showcasing services, project portfolio, and team. The admin dashboard uses CoreUI components for clean data management.</p>
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow">Project Case Study · Web Development</div>
+      <h1 class="hero-title">
+        Alphatera<br>
+        <span class="rust-line">Construction</span><br>
+        Supply
+      </h1>
+      <p class="hero-desc">
+        A bold, industrial-themed B2B website for a construction materials supplier — built
+        to establish a real digital presence, showcase services and completed projects, and
+        replace phone-only inquiries with a structured online request process.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">Figma</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Responsive Web</span>
       </div>
-      <div class="detail-block">
-        <p class="detail-block-title">Key Features</p>
-        <ul class="feature-list">
-          <li>Public B2B website with services, projects, and team pages</li>
-          <li>CoreUI-based admin dashboard for content management</li>
-          <li>Services management — add, edit, and display construction services</li>
-          <li>Project portfolio management with image uploads</li>
-          <li>Team directory with role-based profiles</li>
-          <li>FastAPI backend with secure endpoints and database integration</li>
-        </ul>
-      </div>
-      <div class="detail-block">
-        <p class="detail-block-title">Development Process</p>
-        <div class="process-steps">
-          <div class="process-step">
-            <span class="step-num">01</span>
-            <div class="step-body"><p class="step-title">Design & Branding</p><p class="step-desc">Designed the visual identity and UI in Figma. Used a dark, industrial aesthetic to match the construction brand — bold typography with orange/amber accents.</p></div>
-          </div>
-          <div class="process-step">
-            <span class="step-num">02</span>
-            <div class="step-body"><p class="step-title">Public Website (Angular + Tailwind)</p><p class="step-desc">Built the customer-facing site using Angular with Tailwind CSS for responsive styling. Implemented smooth animations and image-heavy layouts.</p></div>
-          </div>
-          <div class="process-step">
-            <span class="step-num">03</span>
-            <div class="step-body"><p class="step-title">Admin Dashboard (CoreUI)</p><p class="step-desc">Integrated CoreUI component library for the admin panel. Built CRUD interfaces for services, team members, and project listings.</p></div>
-          </div>
-          <div class="process-step">
-            <span class="step-num">04</span>
-            <div class="step-body"><p class="step-title">Backend Integration (FastAPI)</p><p class="step-desc">Connected the frontend to a Python FastAPI backend. Implemented file upload, authentication middleware, and RESTful CRUD endpoints.</p></div>
-          </div>
-        </div>
+      <div class="hero-links">
+        <a href="#" class="hero-link-btn primary">Visit Live Site ↗</a>
+        <a href="#" class="hero-link-btn ghost">View Code on GitHub ↗</a>
       </div>
     </div>
-    <div class="detail-sidebar">
-      <div class="sidebar-block">
-        <p class="sidebar-block-title">Project Info</p>
-        <div class="sidebar-item"><span class="sidebar-item-label">Type</span><span class="sidebar-item-value">B2B Web Platform</span></div>
-        <div class="sidebar-item"><span class="sidebar-item-label">Role</span><span class="sidebar-item-value">Frontend / UI Designer</span></div>
-        <div class="sidebar-item"><span class="sidebar-item-label">Year</span><span class="sidebar-item-value">2024–2025</span></div>
-        <div class="sidebar-item"><span class="sidebar-item-label">Context</span><span class="sidebar-item-value">NTC Region V Internship</span></div>
-      </div>
-      <div class="sidebar-block">
-        <p class="sidebar-block-title">Tech Stack</p>
-        <div class="tags" style="gap:6px">
-          <span class="tag">Angular</span><span class="tag">CoreUI</span><span class="tag">Tailwind CSS</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Figma</span>
-        </div>
-      </div>
+    <div class="hero-preview">
+      <img src="images/projectalphatera/image9.png" alt="Alphatera Construction Supply homepage hero" loading="lazy">
     </div>
   </div>
+</section>
 
+<div class="divider"></div>
+
+<!-- ══ 01 — OVERVIEW ══ -->
+<div class="section">
+  <div class="section-label">01 — Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <p class="section-body">
+    <strong>Alphatera Construction Supply</strong> is a B2B website built for a construction
+    materials and equipment supplier — giving contractors, engineers, and project owners a
+    single place to browse services, review completed projects, and submit a technical
+    inquiry without needing to call in.
+  </p>
+
+  <div class="overview-grid">
+    <div class="overview-block">
+      <span class="overview-label">My Role</span>
+      <span class="overview-value">UI/UX Designer &amp; Frontend Developer</span>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Tools &amp; Tech Stack</span>
+      <div class="overview-stack">
+        <span class="stack-pill">Figma</span>
+        <span class="stack-pill">HTML</span>
+        <span class="stack-pill">CSS</span>
+        <span class="stack-pill">JavaScript</span>
+      </div>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Links</span>
+      <span class="overview-value">
+        <a href="#" style="color:#B5451B;text-decoration:none;">Visit Live Site</a> ·
+        <a href="#" style="color:#B5451B;text-decoration:none;">View Code on GitHub</a>
+      </span>
+    </div>
+  </div>
 </div>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — THE CHALLENGE ══ -->
+<div class="section">
+  <div class="section-label">02 — The Challenge</div>
+  <h2 class="section-title">The<br>Challenge</h2>
+  <div class="challenge-block">
+    <p>
+      Alphatera had no real website — inquiries came in entirely through phone calls, with
+      no way for potential clients to browse services, see past projects, or understand
+      pricing expectations before reaching out. This made the business hard to discover
+      online and put unnecessary friction on every new lead. The goal was to build a
+      professional, industrial-feeling site that could handle discovery, credibility, and
+      inquiry in one flow — without needing a phone call just to get started.
+    </p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — DESIGN PROCESS ══ -->
+<div class="section">
+  <div class="section-label">03 — Design Process</div>
+  <h2 class="section-title">From Design<br>to Code</h2>
+  <div class="process-bridge">
+    <div class="process-bridge-text">
+      <p>
+        Before writing any code, this project went through a full UI/UX planning phase.
+        User flows, wireframes, and a dark, industrial design system were built in Figma
+        first — making sure the site would feel credible and trustworthy to contractors
+        and engineers before a single line of the real interface was built.
+      </p>
+      <a href="design-alphatera.html" class="process-bridge-link">Read the Full UI/UX Case Study →</a>
+    </div>
+    <div class="process-bridge-visual">
+      <img src="images/figmaalphatera/hero.png" alt="Alphatera Figma design preview">
+      <img src="images/projectalphatera/image9.png" alt="Alphatera live homepage">
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — SOLUTION & KEY FEATURES ══ -->
+<div class="section">
+  <div class="section-label">04 — The Solution</div>
+  <h2 class="section-title">Key<br>Features</h2>
+  <p class="section-body">A look at the actual, working website — every screen below is a real screenshot from the live site.</p>
+
+  <div class="screens-alternating">
+
+    <!-- Row 1 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectalphatera/image9.png" alt="Alphatera homepage hero" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Storefront Entry</div>
+        <h3 class="feature-text-title">Homepage</h3>
+        <p class="feature-text-desc">A bold, industrial hero establishes the brand immediately, with clear "Explore Services" and "Request Quote" calls to action above the fold.</p>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectalphatera/image11.png" alt="Alphatera About Us page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Credibility</div>
+        <h3 class="feature-text-title">About Us</h3>
+        <p class="feature-text-desc">Tells the company's story and positions Alphatera as a dependable partner for contractors, builders, and engineers — reinforcing trust before a visitor reaches the services page.</p>
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectalphatera/image3.png" alt="Alphatera services page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Service Catalog</div>
+        <h3 class="feature-text-title">What We Offer</h3>
+        <p class="feature-text-desc">Materials Supply, Equipment Rental, and Delivery Services each get their own card with a clear feature checklist — letting visitors self-qualify before contacting sales.</p>
+      </div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectalphatera/image7.png" alt="Alphatera projects portfolio page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Proof of Work</div>
+        <h3 class="feature-text-title">Project Portfolio</h3>
+        <p class="feature-text-desc">A filterable gallery of completed projects — by Infrastructure, Commercial, Industrial, or Residential — giving B2B buyers the proof-of-capability they need before reaching out.</p>
+      </div>
+    </div>
+
+    <!-- Row 5 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectalphatera/image6.png" alt="Alphatera team page" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Human Layer</div>
+        <h3 class="feature-text-title">Meet Our Experts</h3>
+        <p class="feature-text-desc">Puts real faces behind the company — adding a layer of credibility that a phone-only business never had.</p>
+      </div>
+    </div>
+
+    <!-- Row 6 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectalphatera/image4.png" alt="Alphatera technical inquiry form" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Lead Capture</div>
+        <h3 class="feature-text-title">Technical Inquiry Form</h3>
+        <p class="feature-text-desc">Replaces the old phone-only process with a structured form — project category, estimated budget, and technical specifications — paired with a live map showing the office location.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TECHNICAL CHALLENGES & LESSONS ══ -->
+<div class="section">
+  <div class="section-label">05 — Technical Challenges &amp; Lessons</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+
+  <div class="tech-list">
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">The project filtering on the Projects page (All, Infrastructure, Commercial, Industrial, Residential) needed to feel instant, but a naive implementation caused visible layout jank as cards re-flowed on every filter click.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Switched to toggling a CSS class per card instead of re-rendering the grid, and added a short transition on opacity/transform — making filter switches feel instant instead of janky.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">The location map on the Contact page needed to work without any paid API key, since this was a small business site with no budget for map services.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Used Leaflet with OpenStreetMap tiles instead of a paid provider — giving the client a fully functional, branded location map at zero ongoing cost.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">The dark, image-heavy design (full-bleed construction photography throughout) risked slow load times, especially on the mobile connections contractors often use on-site.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Compressed and served all imagery through optimized formats with lazy loading applied below the fold, keeping the page fast without sacrificing the bold, photo-driven visual style.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESULTS & IMPACT ══ -->
+<div class="section">
+  <div class="section-label">06 — Results &amp; Impact</div>
+  <h2 class="section-title">Results &amp;<br>Impact</h2>
+
+  <div class="results-grid">
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Successfully translated the full Figma design system into a working, responsive website — matching the dark industrial aesthetic pixel-for-pixel.</p>
+    </div>
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Replaced a phone-only inquiry process with a structured technical inquiry form, giving the business a real digital front door for the first time.</p>
+    </div>
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Gave the company a credible, professional online presence — services, project portfolio, and team all in one place, built to convert visitors into qualified leads.</p>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ CTA ══ -->
+<section id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Interested in this project?</div>
+    <h2 class="cta-title">Let's Build<br>Something Together</h2>
+    <p class="cta-desc">Have a project in mind? I'd love to hear about it.</p>
+    <a href="contact.html" class="btn-primary">Get In Touch →</a>
+  </div>
+</section>
 
 <footer>© 2026 Kent John C. Domalaon. All rights reserved.</footer>
 
-<script>
-  const saved = localStorage.getItem('theme') || 'light';
-  document.documentElement.setAttribute('data-theme', saved);
-  updateThemeBtn(saved);
-  function toggleTheme() {
-    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
-    updateThemeBtn(next);
-  }
-  function updateThemeBtn(theme) {
-    document.querySelector('.theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
-    document.querySelector('.theme-label').textContent = theme === 'dark' ? 'Light' : 'Dark';
-  }
-  function setImg(src, thumb) {
-    document.getElementById('main-img').src = src;
-    document.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
-    thumb.classList.add('active');
-  }
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-</script>
+<script src="project-alphatera.js"></script>
 </body>
 </html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>R5 V2 Intranet System — Project Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project-r5v2.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="designs.html" class="nav-logo">KG.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="projects.html" class="nav-back">← Back to Projects</a>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow">Project Case Study · Enterprise Intranet</div>
+      <h1 class="hero-title">
+        R5 V2<br>
+        <span class="navy-line">Intranet</span><br>
+        System
+      </h1>
+      <p class="hero-desc">
+        A redesigned and improved version of NTC Region V's internal web platform — built
+        to replace the legacy system with a scalable, modern interface that meets the
+        day-to-day needs of NTC Region V employees, from network validation to personnel
+        records.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">Angular</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">Python</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Chart.js</span>
+        <span class="tag">Figma</span>
+      </div>
+      <div class="hero-links">
+        <a href="#" class="hero-link-btn primary">Visit Live Site ↗</a>
+        <a href="#" class="hero-link-btn ghost">View Code on GitHub ↗</a>
+      </div>
+    </div>
+    <div class="hero-preview">
+      <div class="blur-wrap">
+        <img src="images/projectr5v2/dashboard.png" alt="R5 V2 Intranet dashboard preview" loading="lazy">
+        <div class="blur-patch" style="top:12%; left:5%; width:90%; height:35%;"></div>
+        <div class="blur-patch" style="top:55%; left:5%; width:90%; height:35%;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 01 — OVERVIEW ══ -->
+<div class="section">
+  <div class="section-label">01 — Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <p class="section-body">
+    <strong>R5 V2</strong> is the redesigned internal web platform for <strong>NTC Region V</strong>
+    (National Telecommunications Commission) — built to aggregate data across multiple network
+    infrastructure datasets, provide administrative dashboards, and manage personnel records and
+    regulatory submissions, all in one centralized platform.
+  </p>
+
+  <div class="overview-grid">
+    <div class="overview-block">
+      <span class="overview-label">Type</span>
+      <span class="overview-value">Enterprise Intranet</span>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">My Role</span>
+      <span class="overview-value">Full-Stack Developer &amp; UI Designer</span>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Year</span>
+      <span class="overview-value">2024–2025</span>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Context</span>
+      <span class="overview-value">NTC Region V Internship</span>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Tools &amp; Tech Stack</span>
+      <div class="overview-stack">
+        <span class="stack-pill">Angular</span>
+        <span class="stack-pill">TypeScript</span>
+        <span class="stack-pill">FastAPI</span>
+        <span class="stack-pill">Python</span>
+        <span class="stack-pill">MySQL</span>
+        <span class="stack-pill">Chart.js</span>
+        <span class="stack-pill">Figma</span>
+      </div>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Links</span>
+      <span class="overview-value">
+        <a href="#" style="color:#1E3A8A;text-decoration:none;">Visit Live Site</a> ·
+        <a href="#" style="color:#1E3A8A;text-decoration:none;">View Code on GitHub</a>
+      </span>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — THE CHALLENGE ══ -->
+<div class="section">
+  <div class="section-label">02 — The Challenge</div>
+  <h2 class="section-title">The<br>Challenge</h2>
+  <div class="challenge-block">
+    <p>
+      The legacy system NTC Region V relied on was slow, difficult to maintain, and not built
+      to scale with the volume of connectivity validation data being collected across the
+      region. Staff needed a platform that could aggregate data from multiple telecom
+      infrastructure datasets — internet gateway, core/backbone, middle mile, and last mile —
+      into a single, centralized view, without requiring a technical background to navigate
+      it. The goal of R5 V2 was to modernize this experience end-to-end while staying
+      scalable enough to grow with the region's data.
+    </p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — DESIGN PROCESS ══ -->
+<div class="section">
+  <div class="section-label">03 — Design Process</div>
+  <h2 class="section-title">From Design<br>to Code</h2>
+  <div class="process-bridge">
+    <div class="process-bridge-text">
+      <p>
+        Before writing any code, this project went through a full UI/UX planning phase in
+        Figma — mapping out user flows for validation, dashboards, and role-based access
+        (Admin, Staff, Viewer) to make sure the final interface would hold up to real,
+        day-to-day government office use.
+      </p>
+      <a href="#" class="process-bridge-link">Read the Full UI/UX Case Study →</a>
+    </div>
+    <div class="process-bridge-visual">
+      <img src="images/figmar5v2/DASHBOARD.png" alt="R5 V2 Figma design preview">
+      <div class="blur-wrap">
+        <img src="images/projectr5v2/dashboard.png" alt="R5 V2 live dashboard">
+        <div class="blur-patch" style="top:12%; left:5%; width:90%; height:35%;"></div>
+        <div class="blur-patch" style="top:55%; left:5%; width:90%; height:35%;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — SOLUTION & KEY FEATURES ══ -->
+<div class="section">
+  <div class="section-label">04 — The Solution</div>
+  <h2 class="section-title">Key<br>Features</h2>
+  <p class="section-body">A look at the actual, working system — screenshots below show real screens from the live platform. Record-level data has been blurred for confidentiality.</p>
+
+  <div class="screens-alternating">
+
+    <!-- Row 1 — Login (no data, not blurred) -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectr5v2/ntclogin.png" alt="R5 V2 NTC Portal login screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Access</div>
+        <h3 class="feature-text-title">User Authentication</h3>
+        <p class="feature-text-desc">Role-based access control (Admin, Staff, Viewer) secured with Firebase Auth and JWT — with an option to sign in via NTC ID or Google.</p>
+      </div>
+    </div>
+
+    <!-- Row 2 — Dashboard -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/dashboard1.png" alt="R5 V2 dashboard with map and recent entries" loading="lazy">
+          <div class="blur-patch" style="top:8%; left:5%; width:90%; height:30%;"></div>
+          <div class="blur-patch" style="top:60%; left:5%; width:90%; height:32%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Real-Time Visualization</div>
+        <h3 class="feature-text-title">Dashboard</h3>
+        <p class="feature-text-desc">Monthly validation targets, recent last mile entries, and a live regional map come together in one view — giving staff an immediate read on where data collection stands.</p>
+        <ul class="screen-feature-list">
+          <li>Monthly validation target gauge with year/month filters</li>
+          <li>Recent Last Mile Entries table for quick review</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row 3 — Map / Infrastructure -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/map.png" alt="R5 V2 telecom infrastructure map with location popup" loading="lazy">
+          <div class="blur-patch" style="top:30%; left:30%; width:40%; height:25%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Map Integration</div>
+        <h3 class="feature-text-title">Telecom Infrastructure Monitoring</h3>
+        <p class="feature-text-desc">An interactive Bicol Region map plots every validation record by location and carrier (Smart, Globe, DITO), with click-to-view details for each point.</p>
+      </div>
+    </div>
+
+    <!-- Row 4 — Regional overview (pin map) -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/pin map.png" alt="R5 V2 regional map zoomed out view" loading="lazy">
+          <div class="blur-patch" style="top:5%; left:5%; width:35%; height:20%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Map Integration</div>
+        <h3 class="feature-text-title">Regional Overview</h3>
+        <p class="feature-text-desc">Zooming out gives a region-wide view of validation coverage across the entire Bicol region, color-coded by carrier for fast visual scanning.</p>
+      </div>
+    </div>
+
+    <!-- Row 5 — Internet Gateway Framework -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/internetgateway.png" alt="R5 V2 internet gateway framework screen" loading="lazy">
+          <div class="blur-patch" style="top:8%; left:5%; width:90%; height:22%;"></div>
+          <div class="blur-patch" style="top:38%; left:5%; width:90%; height:55%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Dataset Management</div>
+        <h3 class="feature-text-title">Internet Gateway Framework</h3>
+        <p class="feature-text-desc">Per-carrier summary cards (Smart, Globe, DITO, All Telcos) with uptime, packet loss, and latency, paired with a filterable, searchable connectivity records table.</p>
+      </div>
+    </div>
+
+    <!-- Row 6 — Validation Page Data -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/validation data.png" alt="R5 V2 validation page data screen" loading="lazy">
+          <div class="blur-patch" style="top:20%; left:5%; width:90%; height:65%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Dataset Management</div>
+        <h3 class="feature-text-title">Validation Page Data</h3>
+        <p class="feature-text-desc">Upload/download speed, signal strength, and coverage gaps tracked per carrier — with region, province, city, and barangay filters to drill down fast.</p>
+      </div>
+    </div>
+
+    <!-- Row 7 — Last Mile Records -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/data.png" alt="R5 V2 last mile records table" loading="lazy">
+          <div class="blur-patch" style="top:20%; left:5%; width:90%; height:65%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Dataset Management</div>
+        <h3 class="feature-text-title">Last Mile Records</h3>
+        <p class="feature-text-desc">Detailed per-record metrics — download/upload speed, latency, packet loss, jitter, and service availability — in a single sortable, editable table.</p>
+      </div>
+    </div>
+
+    <!-- Row 8 — Validation Records -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <div class="blur-wrap">
+          <img src="images/projectr5v2/data1.png" alt="R5 V2 validation records table" loading="lazy">
+          <div class="blur-patch" style="top:20%; left:5%; width:90%; height:65%;"></div>
+        </div>
+        <p class="blurred-data-note">Data blurred for confidentiality</p>
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Dataset Management</div>
+        <h3 class="feature-text-title">Validation Records</h3>
+        <p class="feature-text-desc">A full, paginated log of every validation test performed — technology type, service provider, upload/download data size, and edit actions in one consistent layout.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TECHNICAL CHALLENGES & LESSONS ══ -->
+<div class="section">
+  <div class="section-label">05 — Technical Challenges &amp; Lessons</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+
+  <div class="tech-list">
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">Aggregating data across multiple network infrastructure datasets (internet gateway, core/backbone, middle mile, last mile) into unified dashboard views meant the frontend was making several heavy API calls, which slowed down initial page loads.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Restructured the FastAPI endpoints to return pre-aggregated summary data instead of raw records, and added pagination on the Angular side — cutting the data actually transferred on first load significantly.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">Role-based access control (Admin, Staff, Viewer) needed to be enforced consistently across both the Angular frontend and the FastAPI backend — not just hidden UI elements that a determined user could bypass.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Implemented JWT-based auth guards on the Angular route level for UI protection, backed by matching permission checks on every FastAPI endpoint, so access control couldn't be bypassed just by hitting the API directly.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">Plotting hundreds of validation records on the Leaflet map caused noticeable lag when panning and zooming across the full Bicol region.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Added marker clustering so nearby points group together at low zoom levels and only expand into individual markers as the user zooms in — keeping the map smooth regardless of how many records are loaded.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESULTS & IMPACT ══ -->
+<div class="section">
+  <div class="section-label">06 — Results &amp; Impact</div>
+  <h2 class="section-title">Results &amp;<br>Impact</h2>
+
+  <div class="results-grid">
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Successfully replaced the legacy system with a modern, scalable Angular + FastAPI + MySQL platform built to grow with NTC Region V's data needs.</p>
+    </div>
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Centralized network infrastructure data, personnel records, and regulatory submissions into a single platform — replacing what used to be scattered across multiple disconnected tools.</p>
+    </div>
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Delivered a responsive interface optimized for both desktop and tablet use, matching how NTC Region V staff actually work in the field and in the office.</p>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ CTA ══ -->
+<section id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Interested in this project?</div>
+    <h2 class="cta-title">Let's Build<br>Something Together</h2>
+    <p class="cta-desc">Have a project in mind? I'd love to hear about it.</p>
+    <a href="contact.html" class="btn-primary">Get In Touch →</a>
+  </div>
+</section>
+
+<footer>© 2026 Kent John C. Domalaon. All rights reserved.</footer>
+
+<script src="project-r5v2.js"></script>
+</body>
+</html>

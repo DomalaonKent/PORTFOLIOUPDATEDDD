@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aquavon — Project Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project-aquavon.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="designs.html" class="nav-logo">KG.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="projects.html" class="nav-back">← Back to Projects</a>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow">Project Case Study · Full-Stack Development</div>
+      <h1 class="hero-title">
+        Aquavon<br>
+        <span class="blue-line">Management</span><br>
+        System
+      </h1>
+      <p class="hero-desc">
+        A full-stack management system for a real water refilling station — built to
+        replace manual, paper-based order tracking with a connected digital dashboard
+        covering orders, customers, inventory, transactions, and driver commissions.
+      </p>
+      <div class="hero-tags">
+        <span class="tag active">Figma</span>
+        <span class="tag">Angular</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Flutter</span>
+      </div>
+      <div class="hero-links">
+        <a href="#" class="hero-link-btn primary">Visit Live Site ↗</a>
+        <a href="#" class="hero-link-btn ghost">View Code on GitHub ↗</a>
+      </div>
+    </div>
+    <div class="hero-preview">
+      <img src="images/projectaquavon/image5.png" alt="Aquavon dashboard preview" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ 01 — OVERVIEW ══ -->
+<div class="section">
+  <div class="section-label">01 — Overview</div>
+  <h2 class="section-title">Project<br>Overview</h2>
+  <p class="section-body">
+    <strong>Aquavon</strong> is a full-stack water refilling station management system — built
+    to give staff a single, connected view of daily operations instead of tracking everything
+    by hand across notebooks and messaging apps.
+  </p>
+
+  <div class="overview-grid">
+    <div class="overview-block">
+      <span class="overview-label">My Role</span>
+      <span class="overview-value">UI/UX Designer &amp; Full-Stack Developer</span>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Tools &amp; Tech Stack</span>
+      <div class="overview-stack">
+        <span class="stack-pill">Figma</span>
+        <span class="stack-pill">Angular</span>
+        <span class="stack-pill">FastAPI</span>
+        <span class="stack-pill">PostgreSQL</span>
+        <span class="stack-pill">Flutter</span>
+      </div>
+    </div>
+    <div class="overview-block">
+      <span class="overview-label">Links</span>
+      <span class="overview-value">
+        <a href="#" style="color:#1A56DB;text-decoration:none;">Visit Live Site</a> ·
+        <a href="#" style="color:#1A56DB;text-decoration:none;">View Code on GitHub</a>
+      </span>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 02 — THE CHALLENGE ══ -->
+<div class="section">
+  <div class="section-label">02 — The Challenge</div>
+  <h2 class="section-title">The<br>Challenge</h2>
+  <div class="challenge-block">
+    <p>
+      Before Aquavon, day-to-day operations at the water refilling station ran entirely
+      on paper logs and word-of-mouth — orders, driver assignments, and payments were
+      tracked by hand, making it easy to lose track of pending deliveries, outstanding
+      balances, and stock levels. The goal of this project was to build a single,
+      connected system that staff could actually rely on day to day, without needing
+      any technical background to use it.
+    </p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 03 — DESIGN PROCESS ══ -->
+<div class="section">
+  <div class="section-label">03 — Design Process</div>
+  <h2 class="section-title">From Design<br>to Code</h2>
+  <div class="process-bridge">
+    <div class="process-bridge-text">
+      <p>
+        Before writing any code, this project went through a full UI/UX planning phase.
+        User flows, wireframes, and interactive prototypes were built in Figma first —
+        making sure the dashboard would actually make sense to non-technical staff before
+        a single line of the real interface was built.
+      </p>
+      <a href="design-aquavon.html" class="process-bridge-link">Read the Full UI/UX Case Study →</a>
+    </div>
+    <div class="process-bridge-visual">
+      <img src="images/figmaaquavon/hero.png" alt="Aquavon Figma design preview">
+      <img src="images/projectaquavon/image5.png" alt="Aquavon live dashboard">
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 04 — SOLUTION & KEY FEATURES ══ -->
+<div class="section">
+  <div class="section-label">04 — The Solution</div>
+  <h2 class="section-title">Key<br>Features</h2>
+  <p class="section-body">A look at the actual, working system — every screen below is a real screenshot from the live app.</p>
+
+  <div class="screens-alternating">
+
+    <!-- Row 1 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image3.png" alt="Aquavon login screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Access</div>
+        <h3 class="feature-text-title">Secure Login</h3>
+        <p class="feature-text-desc">A simple, branded entry point into the admin system — keeping access restricted to authorized staff only.</p>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image5.png" alt="Aquavon dashboard screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Responsive Dashboard</div>
+        <h3 class="feature-text-title">Live Overview</h3>
+        <p class="feature-text-desc">Today's sales, monthly totals, order counts, and driver commissions in one glance — no digging through separate pages to check on the day's performance.</p>
+        <ul class="screen-feature-list">
+          <li>Real-time stat cards for sales, orders, and commissions</li>
+          <li>Sales overview chart comparing daily sales vs. driver commission</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image6.png" alt="Aquavon orders screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Smart Search &amp; Filtering</div>
+        <h3 class="feature-text-title">Orders</h3>
+        <p class="feature-text-desc">A full orders table with status, payment, and delivery filters, plus search — so staff can find any order in seconds instead of scrolling through a paper log.</p>
+      </div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image1.png" alt="Aquavon new order form" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Secure Form Processing</div>
+        <h3 class="feature-text-title">New Order</h3>
+        <p class="feature-text-desc">A guided, step-by-step form for creating a new order — customer, delivery details, gallon count, and payment method captured in one clean flow.</p>
+      </div>
+    </div>
+
+    <!-- Row 5 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image8.png" alt="Aquavon order history modal" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Records</div>
+        <h3 class="feature-text-title">Order History</h3>
+        <p class="feature-text-desc">A searchable, date-filtered log of every past order — replacing what used to be a physical logbook with a paginated, always-accessible record.</p>
+      </div>
+    </div>
+
+    <!-- Row 6 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image7.png" alt="Aquavon customers screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Customer Management</div>
+        <h3 class="feature-text-title">Customers</h3>
+        <p class="feature-text-desc">A full customer directory with order history and outstanding balance tracked per customer — plus a quick view of top customers by order volume.</p>
+      </div>
+    </div>
+
+    <!-- Row 7 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image10.png" alt="Aquavon transactions screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Financial Tracking</div>
+        <h3 class="feature-text-title">Transactions</h3>
+        <p class="feature-text-desc">Every payment, collection, and outstanding balance logged and summarized — built for easy reconciliation at the end of each day.</p>
+      </div>
+    </div>
+
+    <!-- Row 8 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image2.png" alt="Aquavon inventory screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Stock Monitoring</div>
+        <h3 class="feature-text-title">Inventory</h3>
+        <p class="feature-text-desc">Real-time gallon stock tracked by status — used, available, and defective — with a minimum stock alert so the station never runs out unexpectedly.</p>
+      </div>
+    </div>
+
+    <!-- Row 9 -->
+    <div class="feature-row">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image4.png" alt="Aquavon driver and commission screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">Payroll Automation</div>
+        <h3 class="feature-text-title">Driver &amp; Commission</h3>
+        <p class="feature-text-desc">Automatically calculates driver commission based on successful deliveries and payments received — removing manual computation at payout time.</p>
+      </div>
+    </div>
+
+    <!-- Row 10 -->
+    <div class="feature-row reverse">
+      <div class="feature-media">
+        <img src="images/projectaquavon/image9.png" alt="Aquavon settings screen" loading="lazy">
+      </div>
+      <div class="feature-text">
+        <div class="feature-text-label">System Configuration</div>
+        <h3 class="feature-text-title">Settings</h3>
+        <p class="feature-text-desc">Full control over currency, date/time formats, order defaults, user management, and data backup — all without needing developer access.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 05 — TECHNICAL CHALLENGES & LESSONS ══ -->
+<div class="section">
+  <div class="section-label">05 — Technical Challenges &amp; Lessons</div>
+  <h2 class="section-title">What I<br>Learned</h2>
+
+  <div class="tech-list">
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">Connecting the Angular frontend to a real FastAPI backend surfaced environment issues that never show up in a purely front-end mockup — CORS errors, SSR hydration mismatches, and Windows/PowerShell-specific quirks during local development.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Debugged each issue at the source rather than patching around it — configured CORS properly on the FastAPI side, fixed SSR hydration by auditing where browser-only APIs were being called too early, and documented the correct local dev setup so the environment issues wouldn't resurface.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">Early dashboard charts relied on an external charting library, which added bundle size and made the visuals harder to fully control and theme.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Rebuilt the sales overview chart using pure SVG instead — no external dependency, smaller bundle, and full control over styling to match the rest of the dashboard's design system.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-row">
+        <span class="tech-tag problem">Problem</span>
+        <p class="tech-text">Seeding realistic customer, order, and transaction data into PostgreSQL for testing was slow and error-prone when done manually.</p>
+      </div>
+      <div class="tech-row">
+        <span class="tech-tag solution">Solution</span>
+        <p class="tech-text">Wrote a repeatable seeding script so the database could be reset to a realistic, populated state on demand — making it far faster to test every screen against real-looking data instead of empty tables.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ 06 — RESULTS & IMPACT ══ -->
+<div class="section">
+  <div class="section-label">06 — Results &amp; Impact</div>
+  <h2 class="section-title">Results &amp;<br>Impact</h2>
+
+  <div class="results-grid">
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Successfully translated the full Figma design system into pixel-accurate, working code across every major page of the dashboard.</p>
+    </div>
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Replaced a fully manual, paper-based order and inventory process with a connected digital system covering orders, customers, transactions, inventory, and driver payroll.</p>
+    </div>
+    <div class="result-row">
+      <span class="result-check">✓</span>
+      <p class="result-text">Built entirely on a real, functioning stack — Angular, FastAPI, and PostgreSQL — rather than a static prototype, giving the station an actual tool it can run on day one.</p>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══ CTA ══ -->
+<section id="cta">
+  <div class="cta-inner">
+    <div class="cta-label">Interested in this project?</div>
+    <h2 class="cta-title">Let's Build<br>Something Together</h2>
+    <p class="cta-desc">Have a project in mind? I'd love to hear about it.</p>
+    <a href="contact.html" class="btn-primary">Get In Touch →</a>
+  </div>
+</section>
+
+<footer>© 2026 Kent John C. Domalaon. All rights reserved.</footer>
+
+<script src="project-aquavon.js"></script>
+</body>
+</html>
